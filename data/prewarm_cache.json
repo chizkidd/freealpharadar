@@ -3,21 +3,21 @@
     "yfinance": {
       "ticker": "ABAT",
       "info": {
-        "website": "https://americanbatterytechnology.com",
-        "longName": "American Battery Technology Company",
-        "totalRevenue": 22517426,
-        "sector": "Industrials",
-        "longBusinessSummary": "American Battery Technology Company operates as a battery materials company in the United States. It explores critical minerals, such as lithium, nickel, cobalt, manganese, copper, aluminum, and graphite. The company also involved in the development and commercialization of new technologies for the extraction of these critical minerals; and commercialization of an internally developed integrated process for the recycling of lithium-ion batteries. The company was formerly known as American Battery Metals Corporation and changed its name to American Battery Technology Company in August 2021. American Battery Technology Company was incorporated in 2011 and is headquartered in Reno, Nevada.",
-        "fullTimeEmployees": 191,
-        "industry": "Waste Management",
-        "grossProfits": -3215263,
-        "ebitda": -74496864,
-        "freeCashflow": -5162986,
         "shortName": "American Battery Technology Com",
-        "enterpriseValue": 74530832,
         "symbol": "ABAT",
-        "marketCap": 119285184,
-        "country": "United States"
+        "totalRevenue": 22517426,
+        "ebitda": -74496864,
+        "grossProfits": -3215263,
+        "industry": "Waste Management",
+        "country": "United States",
+        "website": "https://americanbatterytechnology.com",
+        "freeCashflow": -5162986,
+        "marketCap": 119716072,
+        "enterpriseValue": 76613480,
+        "fullTimeEmployees": 191,
+        "longBusinessSummary": "American Battery Technology Company operates as a battery materials company in the United States. It explores critical minerals, such as lithium, nickel, cobalt, manganese, copper, aluminum, and graphite. The company also involved in the development and commercialization of new technologies for the extraction of these critical minerals; and commercialization of an internally developed integrated process for the recycling of lithium-ion batteries. The company was formerly known as American Battery Metals Corporation and changed its name to American Battery Technology Company in August 2021. American Battery Technology Company was incorporated in 2011 and is headquartered in Reno, Nevada.",
+        "longName": "American Battery Technology Company",
+        "sector": "Industrials"
       },
       "history": [
         {
@@ -672,8 +672,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 0.8305000066757202,
-          "volume": 93922183.0
+          "close": 0.8335000276565552,
+          "volume": 96288325.0
         }
       ],
       "income_statement": [
@@ -1523,16 +1523,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 119285184,
-        "enterprise_value": 74530832,
+        "market_cap": 119716072,
+        "enterprise_value": 76613480,
         "short_ratio": 5.3,
         "short_percent_of_float": 0.1996,
-        "held_percent_institutions": 0.34735,
+        "held_percent_institutions": 0.34737998,
         "held_percent_insiders": 0.081149995,
         "sector": "Industrials",
         "industry": "Waste Management",
         "trailing_pe": null,
-        "price_to_book": 1.009113,
+        "price_to_book": 1.0127583,
         "gross_margins": -0.14279,
         "profit_margins": 0.0,
         "revenue_growth": 0.827
@@ -1874,8 +1874,14 @@
         ]
       },
       "insider_transactions": {
-        "form4_count": 245,
+        "form4_count": 247,
         "recent": [
+          {
+            "date": "2026-12-28"
+          },
+          {
+            "date": "2026-12-28"
+          },
           {
             "date": "2026-12-18"
           },
@@ -1944,12 +1950,6 @@
           },
           {
             "date": "2026-06-15"
-          },
-          {
-            "date": "2026-06-08"
-          },
-          {
-            "date": "2026-06-08"
           }
         ]
       },
@@ -1965,21 +1965,21 @@
     "yfinance": {
       "ticker": "TENB",
       "info": {
-        "website": "https://www.tenable.com",
-        "longName": "Tenable Holdings, Inc.",
-        "totalRevenue": 1067486016,
-        "sector": "Technology",
-        "longBusinessSummary": "Tenable Holdings, Inc. provides cyber exposure management solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. Its platforms include Tenable AI Exposure, a solution that helps organizations identify, assess, and reduce security risks associated with the use of artificial intelligence technologies; Tenable Vulnerability Management, a cloud-delivered software as a service that provides organizations with a risk-based view of traditional and modern attack surfaces; Tenable Cloud Security, a cloud security solution for use in exposing and closing priority security gaps caused by misconfigurations, risky entitlements, and vulnerabilities; Tenable Identity Exposure, a solution for end-to-end protection from identity-based threats; and Tenable Web App Scanning, which provides configuration and management of web app scans. The company also provides Tenable Attack Surface Management, an external attack surface management solution; Tenable Security Center, an on-premises vulnerability management solution; and Tenable OT Security, a unified security solution for converged OT/IoT environments that provide threat detection, asset tracking, vulnerability management, and configuration control capabilities to protect OT environments, including industrial networks. In addition, it offers Nessus, a vulnerability assessment solution for cybersecurity industry and enterprise platform; and Nessus Expert, which enables users to programmatically detect cloud infrastructure misconfigurations and vulnerabilities in the design and build phase of the software development lifecycle. Tenable Holdings, Inc. was founded in 2002 and is headquartered in Columbia, Maryland.",
-        "fullTimeEmployees": 1995,
-        "industry": "Software - Infrastructure",
-        "grossProfits": 833862016,
-        "ebitda": 56121000,
-        "freeCashflow": 266911872,
         "shortName": "Tenable Holdings, Inc.",
-        "enterpriseValue": 6263052800,
         "symbol": "TENB",
-        "marketCap": 5980448768,
-        "country": "United States"
+        "totalRevenue": 1067486016,
+        "ebitda": 56121000,
+        "grossProfits": 833862016,
+        "industry": "Software - Infrastructure",
+        "country": "United States",
+        "website": "https://www.tenable.com",
+        "freeCashflow": 266911872,
+        "marketCap": 6057261568,
+        "enterpriseValue": 6403092992,
+        "fullTimeEmployees": 1995,
+        "longBusinessSummary": "Tenable Holdings, Inc. provides cyber exposure management solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. Its platforms include Tenable AI Exposure, a solution that helps organizations identify, assess, and reduce security risks associated with the use of artificial intelligence technologies; Tenable Vulnerability Management, a cloud-delivered software as a service that provides organizations with a risk-based view of traditional and modern attack surfaces; Tenable Cloud Security, a cloud security solution for use in exposing and closing priority security gaps caused by misconfigurations, risky entitlements, and vulnerabilities; Tenable Identity Exposure, a solution for end-to-end protection from identity-based threats; and Tenable Web App Scanning, which provides configuration and management of web app scans. The company also provides Tenable Attack Surface Management, an external attack surface management solution; Tenable Security Center, an on-premises vulnerability management solution; and Tenable OT Security, a unified security solution for converged OT/IoT environments that provide threat detection, asset tracking, vulnerability management, and configuration control capabilities to protect OT environments, including industrial networks. In addition, it offers Nessus, a vulnerability assessment solution for cybersecurity industry and enterprise platform; and Nessus Expert, which enables users to programmatically detect cloud infrastructure misconfigurations and vulnerabilities in the design and build phase of the software development lifecycle. Tenable Holdings, Inc. was founded in 2002 and is headquartered in Columbia, Maryland.",
+        "longName": "Tenable Holdings, Inc.",
+        "sector": "Technology"
       },
       "history": [
         {
@@ -2489,8 +2489,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 57.224998474121094,
-          "volume": 60795628.0
+          "close": 57.959999084472656,
+          "volume": 62319417.0
         }
       ],
       "income_statement": [
@@ -3325,16 +3325,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 5980448768,
-        "enterprise_value": 6263052800,
+        "market_cap": 6057261568,
+        "enterprise_value": 6403092992,
         "short_ratio": 4.67,
         "short_percent_of_float": 0.1765,
-        "held_percent_institutions": 1.2494999,
+        "held_percent_institutions": 1.25064,
         "held_percent_insiders": 0.01509,
         "sector": "Technology",
         "industry": "Software - Infrastructure",
-        "trailing_pe": 440.19232,
-        "price_to_book": -227.08333,
+        "trailing_pe": 445.84616,
+        "price_to_book": -230.0,
         "gross_margins": 0.78115,
         "profit_margins": 0.014780001,
         "revenue_growth": 0.095
@@ -3740,21 +3740,21 @@
     "yfinance": {
       "ticker": "CGEN",
       "info": {
-        "website": "https://cgen.com",
-        "longName": "Compugen Ltd.",
-        "totalRevenue": 75931000,
-        "sector": "Healthcare",
-        "longBusinessSummary": "Compugen Ltd., a clinical-stage therapeutic discovery and development company, engages in the research, development, and commercialization of therapeutics and product candidates in Israel, the United States, and Europe. The company's pipeline consists of COM701, an immuno-oncology pipeline program with an anti-PVRIG antibody; COM902, a therapeutic anti-TIGIT antibody, are in Phase 1 clinical trials and have been evaluated for the treatment of solid tumors as a monotherapy and in combination of PVRIG/PD-1 and PVRIG/TIGIT, as well as PVRIG/PD-1/TIGIT blockade; Bapotulimab, a therapeutic antibody targeting ILDR2 that is evaluated in Phase I clinical trials in patients with na\u00efve head and neck squamous cell carcinoma; and Rilvegostomig, a novel anti- PD-1/TIGIT bispecific antibody, which is in Phase III clinical study in patients with advanced or metastatic non-small cell lung cancer. Its preclinical therapeutic pipeline also includes early-stage immuno-oncology programs focused to address various mechanisms of immune resistance; and COM503, high affinity antibody, which blocks the interaction between IL-18 binding protein and IL-18. The company has collaboration agreement with Bristol-Myers Squibb to evaluate the safety and tolerability of COM701 in combination with Bristol-Myers Squibb's PD-1 immune checkpoint inhibitor Opdivo in patients with advanced solid tumors. It has license agreement with AstraZeneca for the development of bi-specific and multi-specific immuno-oncology antibody products; and Gilead Sciences, Inc. for the research, development, manufacturing, and commercialization of COM503 and other products. The company was incorporated in 1993 and is headquartered in Holon, Israel.",
-        "fullTimeEmployees": 75,
-        "industry": "Biotechnology",
-        "grossProfits": 65477000,
-        "ebitda": 31809750,
-        "freeCashflow": null,
         "shortName": "Compugen Ltd.",
-        "enterpriseValue": 66269324,
         "symbol": "CGEN",
-        "marketCap": 200341568,
-        "country": "Israel"
+        "totalRevenue": 75931000,
+        "ebitda": 31809750,
+        "grossProfits": 65477000,
+        "industry": "Biotechnology",
+        "country": "Israel",
+        "website": "https://cgen.com",
+        "freeCashflow": null,
+        "marketCap": 186606560,
+        "enterpriseValue": 71955416,
+        "fullTimeEmployees": 75,
+        "longBusinessSummary": "Compugen Ltd., a clinical-stage therapeutic discovery and development company, engages in the research, development, and commercialization of therapeutics and product candidates in Israel, the United States, and Europe. The company's pipeline consists of COM701, an immuno-oncology pipeline program with an anti-PVRIG antibody; COM902, a therapeutic anti-TIGIT antibody, are in Phase 1 clinical trials and have been evaluated for the treatment of solid tumors as a monotherapy and in combination of PVRIG/PD-1 and PVRIG/TIGIT, as well as PVRIG/PD-1/TIGIT blockade; Bapotulimab, a therapeutic antibody targeting ILDR2 that is evaluated in Phase I clinical trials in patients with na\u00efve head and neck squamous cell carcinoma; and Rilvegostomig, a novel anti- PD-1/TIGIT bispecific antibody, which is in Phase III clinical study in patients with advanced or metastatic non-small cell lung cancer. Its preclinical therapeutic pipeline also includes early-stage immuno-oncology programs focused to address various mechanisms of immune resistance; and COM503, high affinity antibody, which blocks the interaction between IL-18 binding protein and IL-18. The company has collaboration agreement with Bristol-Myers Squibb to evaluate the safety and tolerability of COM701 in combination with Bristol-Myers Squibb's PD-1 immune checkpoint inhibitor Opdivo in patients with advanced solid tumors. It has license agreement with AstraZeneca for the development of bi-specific and multi-specific immuno-oncology antibody products; and Gilead Sciences, Inc. for the research, development, manufacturing, and commercialization of COM503 and other products. The company was incorporated in 1993 and is headquartered in Holon, Israel.",
+        "longName": "Compugen Ltd.",
+        "sector": "Healthcare"
       },
       "history": [
         {
@@ -5339,8 +5339,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 2.115000009536743,
-          "volume": 6025087.0
+          "close": 1.9700000286102295,
+          "volume": 6192107.0
         }
       ],
       "income_statement": [
@@ -6125,16 +6125,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 200341568,
-        "enterprise_value": 66269324,
+        "market_cap": 186606560,
+        "enterprise_value": 71955416,
         "short_ratio": 5.53,
         "short_percent_of_float": 0.0163,
-        "held_percent_institutions": 0.14897001,
+        "held_percent_institutions": 0.14874,
         "held_percent_insiders": 0.0039399997,
         "sector": "Healthcare",
         "industry": "Biotechnology",
-        "trailing_pe": 5.423077,
-        "price_to_book": 2.403409,
+        "trailing_pe": 5.0512824,
+        "price_to_book": 2.2386365,
         "gross_margins": 0.86232,
         "profit_margins": 0.47899,
         "revenue_growth": 1.021
@@ -6735,21 +6735,21 @@
     "yfinance": {
       "ticker": "LEAT",
       "info": {
-        "website": "https://www.int.leatt.com/",
-        "longName": "Leatt Corporation",
-        "totalRevenue": 72376976,
-        "sector": "Consumer Cyclical",
-        "longBusinessSummary": "Leatt Corporation designs, develops, markets, and distributes personal protective equipment for participants of motor sports and leisure activities in South Africa and internationally. The company offers Leatt-Brace system, an injection molded neck protection system designed to prevent injuries to the cervical spine and neck. It also provides helmets for head and brain protection; and body armor products, including chest protectors, full upper body protectors, upper body protection vests, back protectors, knee braces, knee and elbow guards, off-road motorcycle boots, and mountain biking shoes. In addition, the company offers other products, parts, and accessories, such as goggles and hydrations bags, as well as apparel items that comprise suits, jackets, jerseys, pants, shorts, socks, gloves, sunglasses, and bicycle components; and aftermarket support products; toolbelt, duffel, gear, and helmet bags; backpacks, hats, and hydration kits; and casual clothing and caps. Further, it acts as the original equipment manufacturer for personal protective equipment sold by other brands. The company's products are used by riders of motorcycles, bicycles, snowmobiles, and ATVs. It sells its products to customers through a network of distributors and retailers; and directs end consumers through digital channels and online store at leatt.com. The company was formerly known as Treadzone, Inc. and changed its name to Leatt Corporation in May 2005. Leatt Corporation was founded in 2001 and is headquartered in Durbanville, South Africa.",
-        "fullTimeEmployees": 88,
-        "industry": "Leisure",
-        "grossProfits": 32627326,
-        "ebitda": 8611559,
-        "freeCashflow": 2099075,
         "shortName": "Leatt Corp.",
-        "enterpriseValue": 53219512,
         "symbol": "LEAT",
+        "totalRevenue": 72376976,
+        "ebitda": 8611559,
+        "grossProfits": 32627326,
+        "industry": "Leisure",
+        "country": "South Africa",
+        "website": "https://www.int.leatt.com/",
+        "freeCashflow": 2099075,
         "marketCap": 71478224,
-        "country": "South Africa"
+        "enterpriseValue": 53219512,
+        "fullTimeEmployees": 88,
+        "longBusinessSummary": "Leatt Corporation designs, develops, markets, and distributes personal protective equipment for participants of motor sports and leisure activities in South Africa and internationally. The company offers Leatt-Brace system, an injection molded neck protection system designed to prevent injuries to the cervical spine and neck. It also provides helmets for head and brain protection; and body armor products, including chest protectors, full upper body protectors, upper body protection vests, back protectors, knee braces, knee and elbow guards, off-road motorcycle boots, and mountain biking shoes. In addition, the company offers other products, parts, and accessories, such as goggles and hydrations bags, as well as apparel items that comprise suits, jackets, jerseys, pants, shorts, socks, gloves, sunglasses, and bicycle components; and aftermarket support products; toolbelt, duffel, gear, and helmet bags; backpacks, hats, and hydration kits; and casual clothing and caps. Further, it acts as the original equipment manufacturer for personal protective equipment sold by other brands. The company's products are used by riders of motorcycles, bicycles, snowmobiles, and ATVs. It sells its products to customers through a network of distributors and retailers; and directs end consumers through digital channels and online store at leatt.com. The company was formerly known as Treadzone, Inc. and changed its name to Leatt Corporation in May 2005. Leatt Corporation was founded in 2001 and is headquartered in Durbanville, South Africa.",
+        "longName": "Leatt Corporation",
+        "sector": "Consumer Cyclical"
       },
       "history": [
         {
@@ -8865,7 +8865,7 @@
         "short_ratio": null,
         "short_percent_of_float": null,
         "held_percent_institutions": 0.04882,
-        "held_percent_insiders": 0.48349997,
+        "held_percent_insiders": 0.50442004,
         "sector": "Consumer Cyclical",
         "industry": "Leisure",
         "trailing_pe": 13.690476,
@@ -9420,21 +9420,21 @@
     "yfinance": {
       "ticker": "NSYS",
       "info": {
-        "website": "https://www.nortechsys.com",
-        "longName": "Nortech Systems Incorporated",
-        "totalRevenue": 127216000,
-        "sector": "Healthcare",
-        "longBusinessSummary": "Nortech Systems Incorporated provides engineering design and manufacturing solutions for electromedical devices, electromechanical systems, assemblies, and components in the United States, Mexico, and China. It offers a range of value-added engineering, technical, manufacturing, and support services, including project management, designing, testing, prototyping, manufacturing, supply chain management, and post-market services. The company also provides manufacturing and engineering services that include complex electromedical and electromechanical product, such as medical devices, wire and cable assemblies, printed circuit board assemblies, complex higher-level assemblies, and other box builds for a range of industries. In addition, it offers engineering and repair services. The company serves original equipment manufacturers in the medical devices and imaging, aerospace and defense, and industrial markets through business development teams and independent manufacturers' representatives. Nortech Systems Incorporated was founded in 1990 and is headquartered in Maple Grove, Minnesota.",
-        "fullTimeEmployees": 685,
-        "industry": "Medical Devices",
-        "grossProfits": 21166000,
-        "ebitda": 4033000,
-        "freeCashflow": 3878000,
         "shortName": "Nortech Systems Incorporated",
-        "enterpriseValue": 52061272,
         "symbol": "NSYS",
-        "marketCap": 34819536,
-        "country": "United States"
+        "totalRevenue": 127216000,
+        "ebitda": 4033000,
+        "grossProfits": 21166000,
+        "industry": "Medical Devices",
+        "country": "United States",
+        "website": "https://www.nortechsys.com",
+        "freeCashflow": 3878000,
+        "marketCap": 36022880,
+        "enterpriseValue": 51172880,
+        "fullTimeEmployees": 685,
+        "longBusinessSummary": "Nortech Systems Incorporated provides engineering design and manufacturing solutions for electromedical devices, electromechanical systems, assemblies, and components in the United States, Mexico, and China. It offers a range of value-added engineering, technical, manufacturing, and support services, including project management, designing, testing, prototyping, manufacturing, supply chain management, and post-market services. The company also provides manufacturing and engineering services that include complex electromedical and electromechanical product, such as medical devices, wire and cable assemblies, printed circuit board assemblies, complex higher-level assemblies, and other box builds for a range of industries. In addition, it offers engineering and repair services. The company serves original equipment manufacturers in the medical devices and imaging, aerospace and defense, and industrial markets through business development teams and independent manufacturers' representatives. Nortech Systems Incorporated was founded in 1990 and is headquartered in Maple Grove, Minnesota.",
+        "longName": "Nortech Systems Incorporated",
+        "sector": "Healthcare"
       },
       "history": [
         {
@@ -11449,8 +11449,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 12.150099754333496,
-          "volume": 173502.0
+          "close": 12.569999694824219,
+          "volume": 177967.0
         }
       ],
       "income_statement": [
@@ -12330,16 +12330,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 34819536,
-        "enterprise_value": 52061272,
+        "market_cap": 36022880,
+        "enterprise_value": 51172880,
         "short_ratio": 0.06,
         "short_percent_of_float": 0.00059999997,
         "held_percent_institutions": 0.09001,
         "held_percent_insiders": 0.63762003,
         "sector": "Healthcare",
         "industry": "Medical Devices",
-        "trailing_pe": 19.596935,
-        "price_to_book": 0.9596477,
+        "trailing_pe": 20.606556,
+        "price_to_book": 0.9928125,
         "gross_margins": 0.16638,
         "profit_margins": 0.01427,
         "revenue_growth": 0.084
@@ -12949,21 +12949,21 @@
     "yfinance": {
       "ticker": "CLPS",
       "info": {
-        "website": "https://www.clpsglobal.com",
-        "longName": "CLPS Incorporation",
-        "totalRevenue": 172211328,
-        "sector": "Technology",
-        "longBusinessSummary": "CLPS Incorporation, through its subsidiaries, designs, builds, and delivers IT services, solutions, product services and academic education services in Mainland China, Singapore, Hong Kong, the United States, Japan, India, and internationally. It operates in two segments, IT Services and Academic Education Services. The company offers IT consulting services for banking, including system implementation, testing, and enhancement for various functions; service package, such as planning, development, optimization, software quality assurance, and IT staffing; and fintech solutions comprising integrated development, mainframe and open platform integration, mobile apps, quality management, cloud, and big data solutions. It also provides credit card solutions, which include credit card applications, account setup, authorization and activation, settlement, collection, promotion, point systems, anti-fraud, statement, reporting, and risk management; architecture consulting services for core banking systems, and online and mobile banking; and construction consulting, system development, and testing management. In addition, the company provides e-commerce platform; and automotive solutions, which include big data governance, data analysis, intelligent cockpits, in-car experience interaction, and in-car marketplaces. Further, it engages in the provision of Academic education services; CLPS Virtual Banking Platform; Recruitment and Headhunting; fee-for-service training; and provision of software implementation and ongoing management. It serves banking, wealth management, payment services, e-commerce, automotive, and other sectors. The company was founded in 2005 and is headquartered in Kwun Tong, Hong Kong.",
-        "fullTimeEmployees": 3705,
-        "industry": "Information Technology Services",
-        "grossProfits": 30677612,
-        "ebitda": -7810263,
-        "freeCashflow": 3373060,
         "shortName": "CLPS Incorporation",
-        "enterpriseValue": 38153224,
         "symbol": "CLPS",
+        "totalRevenue": 172211328,
+        "ebitda": -7810263,
+        "grossProfits": 30677612,
+        "industry": "Information Technology Services",
+        "country": "Hong Kong",
+        "website": "https://www.clpsglobal.com",
+        "freeCashflow": 3373060,
         "marketCap": 28367860,
-        "country": "Hong Kong"
+        "enterpriseValue": 37457464,
+        "fullTimeEmployees": 3705,
+        "longBusinessSummary": "CLPS Incorporation, through its subsidiaries, designs, builds, and delivers IT services, solutions, product services and academic education services in Mainland China, Singapore, Hong Kong, the United States, Japan, India, and internationally. It operates in two segments, IT Services and Academic Education Services. The company offers IT consulting services for banking, including system implementation, testing, and enhancement for various functions; service package, such as planning, development, optimization, software quality assurance, and IT staffing; and fintech solutions comprising integrated development, mainframe and open platform integration, mobile apps, quality management, cloud, and big data solutions. It also provides credit card solutions, which include credit card applications, account setup, authorization and activation, settlement, collection, promotion, point systems, anti-fraud, statement, reporting, and risk management; architecture consulting services for core banking systems, and online and mobile banking; and construction consulting, system development, and testing management. In addition, the company provides e-commerce platform; and automotive solutions, which include big data governance, data analysis, intelligent cockpits, in-car experience interaction, and in-car marketplaces. Further, it engages in the provision of Academic education services; CLPS Virtual Banking Platform; Recruitment and Headhunting; fee-for-service training; and provision of software implementation and ongoing management. It serves banking, wealth management, payment services, e-commerce, automotive, and other sectors. The company was founded in 2005 and is headquartered in Kwun Tong, Hong Kong.",
+        "longName": "CLPS Incorporation",
+        "sector": "Technology"
       },
       "history": [
         {
@@ -12988,22 +12988,22 @@
         },
         {
           "date": "2018-09-01 00:00:00-04:00",
-          "close": 8.775249481201172,
+          "close": 8.775250434875488,
           "volume": 1578600.0
         },
         {
           "date": "2018-10-01 00:00:00-04:00",
-          "close": 5.550648212432861,
+          "close": 5.5506486892700195,
           "volume": 1419400.0
         },
         {
           "date": "2018-11-01 00:00:00-04:00",
-          "close": 4.464458465576172,
+          "close": 4.46445894241333,
           "volume": 370300.0
         },
         {
           "date": "2018-12-01 00:00:00-05:00",
-          "close": 1.957244634628296,
+          "close": 1.9572445154190063,
           "volume": 837700.0
         },
         {
@@ -13043,12 +13043,12 @@
         },
         {
           "date": "2019-08-01 00:00:00-04:00",
-          "close": 4.100508689880371,
+          "close": 4.100508213043213,
           "volume": 280500.0
         },
         {
           "date": "2019-09-01 00:00:00-04:00",
-          "close": 4.108596324920654,
+          "close": 4.108595848083496,
           "volume": 602700.0
         },
         {
@@ -13068,7 +13068,7 @@
         },
         {
           "date": "2020-01-01 00:00:00-05:00",
-          "close": 2.4910385608673096,
+          "close": 2.4910383224487305,
           "volume": 744100.0
         },
         {
@@ -13093,12 +13093,12 @@
         },
         {
           "date": "2020-06-01 00:00:00-04:00",
-          "close": 1.7469621896743774,
+          "close": 1.746962070465088,
           "volume": 3464900.0
         },
         {
           "date": "2020-07-01 00:00:00-04:00",
-          "close": 2.054298162460327,
+          "close": 2.054297924041748,
           "volume": 1828200.0
         },
         {
@@ -13108,12 +13108,12 @@
         },
         {
           "date": "2020-09-01 00:00:00-04:00",
-          "close": 2.232229232788086,
+          "close": 2.232229471206665,
           "volume": 979700.0
         },
         {
           "date": "2020-10-01 00:00:00-04:00",
-          "close": 2.4910385608673096,
+          "close": 2.4910383224487305,
           "volume": 20412100.0
         },
         {
@@ -13138,7 +13138,7 @@
         },
         {
           "date": "2021-03-01 00:00:00-05:00",
-          "close": 4.100508689880371,
+          "close": 4.100508213043213,
           "volume": 75509700.0
         },
         {
@@ -13173,7 +13173,7 @@
         },
         {
           "date": "2021-10-01 00:00:00-04:00",
-          "close": 2.4910385608673096,
+          "close": 2.4910383224487305,
           "volume": 8915100.0
         },
         {
@@ -13183,22 +13183,22 @@
         },
         {
           "date": "2021-12-01 00:00:00-05:00",
-          "close": 1.5852062702178955,
+          "close": 1.585206389427185,
           "volume": 2487200.0
         },
         {
           "date": "2022-01-01 00:00:00-05:00",
-          "close": 1.5528552532196045,
+          "close": 1.552855134010315,
           "volume": 924500.0
         },
         {
           "date": "2022-02-01 00:00:00-05:00",
-          "close": 1.7550498247146606,
+          "close": 1.7550499439239502,
           "volume": 922000.0
         },
         {
           "date": "2022-03-01 00:00:00-05:00",
-          "close": 1.7793132066726685,
+          "close": 1.7793134450912476,
           "volume": 1894700.0
         },
         {
@@ -13208,17 +13208,17 @@
         },
         {
           "date": "2022-05-01 00:00:00-04:00",
-          "close": 1.480065107345581,
+          "close": 1.4800652265548706,
           "volume": 446400.0
         },
         {
           "date": "2022-06-01 00:00:00-04:00",
-          "close": 1.2455192804336548,
+          "close": 1.2455191612243652,
           "volume": 438000.0
         },
         {
           "date": "2022-07-01 00:00:00-04:00",
-          "close": 1.1889047622680664,
+          "close": 1.188904881477356,
           "volume": 339100.0
         },
         {
@@ -13228,7 +13228,7 @@
         },
         {
           "date": "2022-09-01 00:00:00-04:00",
-          "close": 1.067587971687317,
+          "close": 1.0675880908966064,
           "volume": 550100.0
         },
         {
@@ -13238,7 +13238,7 @@
         },
         {
           "date": "2022-11-01 00:00:00-04:00",
-          "close": 0.8573054075241089,
+          "close": 0.8573054671287537,
           "volume": 644500.0
         },
         {
@@ -13484,7 +13484,7 @@
         {
           "date": "2026-12-01 00:00:00-05:00",
           "close": 0.949999988079071,
-          "volume": 107093.0
+          "volume": 107104.0
         }
       ],
       "income_statement": [
@@ -14331,7 +14331,7 @@
       ],
       "key_metrics": {
         "market_cap": 28367860,
-        "enterprise_value": 38153224,
+        "enterprise_value": 37457464,
         "short_ratio": 4.16,
         "short_percent_of_float": 0.0018000001,
         "held_percent_institutions": 0.00176,
@@ -14683,26 +14683,26 @@
     "yfinance": {
       "ticker": "ABXL",
       "info": {
-        "website": null,
-        "longName": "Abacus Global Management Inc",
-        "totalRevenue": null,
-        "sector": null,
-        "longBusinessSummary": null,
-        "fullTimeEmployees": null,
-        "industry": null,
-        "grossProfits": null,
-        "ebitda": null,
-        "freeCashflow": null,
         "shortName": "Abacus Global Management, Inc. ",
-        "enterpriseValue": null,
         "symbol": "ABXL",
+        "totalRevenue": null,
+        "ebitda": null,
+        "grossProfits": null,
+        "industry": null,
+        "country": null,
+        "website": null,
+        "freeCashflow": null,
         "marketCap": null,
-        "country": null
+        "enterpriseValue": null,
+        "fullTimeEmployees": null,
+        "longBusinessSummary": null,
+        "longName": "Abacus Global Management Inc",
+        "sector": null
       },
       "history": [
         {
           "date": "2023-11-01 00:00:00-04:00",
-          "close": 19.40377426147461,
+          "close": 19.403770446777344,
           "volume": 10500.0
         },
         {
@@ -14712,32 +14712,32 @@
         },
         {
           "date": "2024-01-01 00:00:00-05:00",
-          "close": 20.094348907470703,
+          "close": 20.09434700012207,
           "volume": 48300.0
         },
         {
           "date": "2024-02-01 00:00:00-05:00",
-          "close": 19.70265007019043,
+          "close": 19.702653884887695,
           "volume": 178200.0
         },
         {
           "date": "2024-03-01 00:00:00-05:00",
-          "close": 19.883554458618164,
+          "close": 19.883560180664062,
           "volume": 114000.0
         },
         {
           "date": "2024-04-01 00:00:00-04:00",
-          "close": 20.040864944458008,
+          "close": 20.040863037109375,
           "volume": 64700.0
         },
         {
           "date": "2024-05-01 00:00:00-04:00",
-          "close": 20.58576202392578,
+          "close": 20.58576011657715,
           "volume": 119100.0
         },
         {
           "date": "2024-06-01 00:00:00-04:00",
-          "close": 20.56157875061035,
+          "close": 20.561580657958984,
           "volume": 79000.0
         },
         {
@@ -14757,22 +14757,22 @@
         },
         {
           "date": "2024-10-01 00:00:00-04:00",
-          "close": 21.80593490600586,
+          "close": 21.805932998657227,
           "volume": 59900.0
         },
         {
           "date": "2024-11-01 00:00:00-04:00",
-          "close": 22.315505981445312,
+          "close": 22.315507888793945,
           "volume": 53300.0
         },
         {
           "date": "2024-12-01 00:00:00-05:00",
-          "close": 28.452274322509766,
+          "close": 28.452272415161133,
           "volume": 1017300.0
         },
         {
           "date": "2025-01-01 00:00:00-05:00",
-          "close": 23.05936050415039,
+          "close": 23.059358596801758,
           "volume": 349900.0
         },
         {
@@ -14782,22 +14782,22 @@
         },
         {
           "date": "2025-03-01 00:00:00-05:00",
-          "close": 21.122495651245117,
+          "close": 21.122493743896484,
           "volume": 836500.0
         },
         {
           "date": "2025-04-01 00:00:00-04:00",
-          "close": 22.332950592041016,
+          "close": 22.33295249938965,
           "volume": 546100.0
         },
         {
           "date": "2025-05-01 00:00:00-04:00",
-          "close": 22.553451538085938,
+          "close": 22.553449630737305,
           "volume": 162900.0
         },
         {
           "date": "2025-06-01 00:00:00-04:00",
-          "close": 21.61446189880371,
+          "close": 21.614463806152344,
           "volume": 395800.0
         },
         {
@@ -14817,12 +14817,12 @@
         },
         {
           "date": "2025-10-01 00:00:00-04:00",
-          "close": 22.928165435791016,
+          "close": 22.92816734313965,
           "volume": 134900.0
         },
         {
           "date": "2025-11-01 00:00:00-04:00",
-          "close": 23.53831672668457,
+          "close": 23.538314819335938,
           "volume": 218800.0
         },
         {
@@ -14832,22 +14832,22 @@
         },
         {
           "date": "2026-01-01 00:00:00-05:00",
-          "close": 24.277957916259766,
+          "close": 24.2779598236084,
           "volume": 102500.0
         },
         {
           "date": "2026-02-01 00:00:00-05:00",
-          "close": 24.226789474487305,
+          "close": 24.226791381835938,
           "volume": 110400.0
         },
         {
           "date": "2026-03-01 00:00:00-05:00",
-          "close": 23.673221588134766,
+          "close": 23.673219680786133,
           "volume": 186200.0
         },
         {
           "date": "2026-04-01 00:00:00-04:00",
-          "close": 24.133750915527344,
+          "close": 24.133752822875977,
           "volume": 117500.0
         },
         {
@@ -14857,7 +14857,7 @@
         },
         {
           "date": "2026-06-01 00:00:00-04:00",
-          "close": 24.271575927734375,
+          "close": 24.271577835083008,
           "volume": 170300.0
         },
         {
@@ -14887,8 +14887,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 21.049999237060547,
-          "volume": 219691.0
+          "close": 21.6200008392334,
+          "volume": 228106.0
         }
       ],
       "income_statement": [
@@ -16183,21 +16183,21 @@
     "yfinance": {
       "ticker": "EMMA",
       "info": {
-        "website": "https://www.emmausmedical.com",
-        "longName": "Emmaus Life Sciences, Inc.",
-        "totalRevenue": 14044000,
-        "sector": "Healthcare",
-        "longBusinessSummary": "Emmaus Life Sciences, Inc., a commercial-stage biopharmaceutical company, discovers, develops, markets, and sells treatments and therapies primarily for rare and orphan diseases in the United States and internationally. The company's lead candidate is Endari, an L-glutamine oral powder to reduce the acute complications of sickle cell disease (SCD) in adult and pediatric patients five years of age and older. It has a license agreement with Kainos Medicine, Inc., which includes the patent rights of IRAK4 inhibitor, referred to as KM10544, for the treatment of cancers, such as leukemia, lymphoma, and solid tumor cancers. Emmaus Life Sciences, Inc. was founded in 2000 and is headquartered in Torrance, California.",
-        "fullTimeEmployees": 32,
-        "industry": "Biotechnology",
-        "grossProfits": 12928000,
-        "ebitda": 3042000,
-        "freeCashflow": 5959625,
         "shortName": "Emmaus Life Sciences, Inc.",
-        "enterpriseValue": 30300466,
         "symbol": "EMMA",
-        "marketCap": 1396746,
-        "country": "United States"
+        "totalRevenue": 14044000,
+        "ebitda": 3042000,
+        "grossProfits": 12928000,
+        "industry": "Biotechnology",
+        "country": "United States",
+        "website": "https://www.emmausmedical.com",
+        "freeCashflow": 5959625,
+        "marketCap": 1365161,
+        "enterpriseValue": 30746162,
+        "fullTimeEmployees": 32,
+        "longBusinessSummary": "Emmaus Life Sciences, Inc., a commercial-stage biopharmaceutical company, discovers, develops, markets, and sells treatments and therapies primarily for rare and orphan diseases in the United States and internationally. The company's lead candidate is Endari, an L-glutamine oral powder to reduce the acute complications of sickle cell disease (SCD) in adult and pediatric patients five years of age and older. It has a license agreement with Kainos Medicine, Inc., which includes the patent rights of IRAK4 inhibitor, referred to as KM10544, for the treatment of cancers, such as leukemia, lymphoma, and solid tumor cancers. Emmaus Life Sciences, Inc. was founded in 2000 and is headquartered in Torrance, California.",
+        "longName": "Emmaus Life Sciences, Inc.",
+        "sector": "Healthcare"
       },
       "history": [
         {
@@ -18022,7 +18022,7 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 0.019899999722838402,
+          "close": 0.019449999555945396,
           "volume": 1754949.0
         }
       ],
@@ -18933,8 +18933,8 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 1396746,
-        "enterprise_value": 30300466,
+        "market_cap": 1365161,
+        "enterprise_value": 30746162,
         "short_ratio": 0.21,
         "short_percent_of_float": 0.00059999997,
         "held_percent_institutions": 0.0,
@@ -18942,7 +18942,7 @@
         "sector": "Healthcare",
         "industry": "Biotechnology",
         "trailing_pe": null,
-        "price_to_book": -0.020347647,
+        "price_to_book": -0.019887526,
         "gross_margins": 0.92054003,
         "profit_margins": -0.61863,
         "revenue_growth": -0.44
@@ -19485,36 +19485,36 @@
     "yfinance": {
       "ticker": "MNDO",
       "info": {
-        "website": "https://mindcti.com",
-        "longName": "MIND C.T.I. Ltd",
-        "totalRevenue": 18939000,
-        "sector": "Technology",
-        "longBusinessSummary": "MIND C.T.I. Ltd., together with its subsidiaries, develops, manufactures, markets, sells, and implements billing and customer care software solutions in the Americas, Europe, Israel, the Asia Pacific, and Africa. It operates in two segments, Billing and Related Services, and Messaging. The company offers billing and customer care solutions that support various services, such as voice, data, and content services, as well as prepaid, postpaid, and pay-in-advance payment models in a single platform. Its solutions also include a workflow engine to support the implementation of business processes, including subscriber registration, order management, trouble ticket, and debt collection; and a point-of-sale solution that covers dealer, store and cashier management, and sales cycle related activities, as well as UC analytics solutions and call accounting systems. In addition, the company offers professional services comprising turnkey project delivery, customer support and maintenance, integration, customizations, and project management; and managed services, including day to day billing operational tasks. Further, it provides PhonEX ONE, a call management system that collects, records, and stores call information, which is used by organizations for telecom expense management, call accounting, traffic analysis, and fraud detection; and a mobile messaging platform. The company offers its products directly, as well as through distributors and resellers primarily to communication service providers, such as traditional wireline and wireless, voice over IP, broadband IP network operators, wireless internet service providers, LTE operators and 5G carriers, and mobile virtual network operators. MIND C.T.I. Ltd. was incorporated in 1995 and is headquartered in Yokneam Illit, Israel.",
-        "fullTimeEmployees": 139,
-        "industry": "Software - Application",
-        "grossProfits": 10588000,
-        "ebitda": 3658000,
-        "freeCashflow": 1160750,
         "shortName": "MIND C.T.I. Ltd.",
-        "enterpriseValue": 11533520,
         "symbol": "MNDO",
-        "marketCap": 23949010,
-        "country": "Israel"
+        "totalRevenue": 18939000,
+        "ebitda": 3658000,
+        "grossProfits": 10588000,
+        "industry": "Software - Application",
+        "country": "Israel",
+        "website": "https://mindcti.com",
+        "freeCashflow": 1160750,
+        "marketCap": 24242264,
+        "enterpriseValue": 11533520,
+        "fullTimeEmployees": 139,
+        "longBusinessSummary": "MIND C.T.I. Ltd., together with its subsidiaries, develops, manufactures, markets, sells, and implements billing and customer care software solutions in the Americas, Europe, Israel, the Asia Pacific, and Africa. It operates in two segments, Billing and Related Services, and Messaging. The company offers billing and customer care solutions that support various services, such as voice, data, and content services, as well as prepaid, postpaid, and pay-in-advance payment models in a single platform. Its solutions also include a workflow engine to support the implementation of business processes, including subscriber registration, order management, trouble ticket, and debt collection; and a point-of-sale solution that covers dealer, store and cashier management, and sales cycle related activities, as well as UC analytics solutions and call accounting systems. In addition, the company offers professional services comprising turnkey project delivery, customer support and maintenance, integration, customizations, and project management; and managed services, including day to day billing operational tasks. Further, it provides PhonEX ONE, a call management system that collects, records, and stores call information, which is used by organizations for telecom expense management, call accounting, traffic analysis, and fraud detection; and a mobile messaging platform. The company offers its products directly, as well as through distributors and resellers primarily to communication service providers, such as traditional wireline and wireless, voice over IP, broadband IP network operators, wireless internet service providers, LTE operators and 5G carriers, and mobile virtual network operators. MIND C.T.I. Ltd. was incorporated in 1995 and is headquartered in Yokneam Illit, Israel.",
+        "longName": "MIND C.T.I. Ltd",
+        "sector": "Technology"
       },
       "history": [
         {
           "date": "2000-08-01 00:00:00-04:00",
-          "close": 0.6302328109741211,
+          "close": 0.6302328705787659,
           "volume": 6384200.0
         },
         {
           "date": "2000-09-01 00:00:00-04:00",
-          "close": 0.7531083822250366,
+          "close": 0.7531083226203918,
           "volume": 3713700.0
         },
         {
           "date": "2000-10-01 00:00:00-04:00",
-          "close": 0.7213982939720154,
+          "close": 0.7213985919952393,
           "volume": 1471700.0
         },
         {
@@ -19524,102 +19524,102 @@
         },
         {
           "date": "2000-12-01 00:00:00-05:00",
-          "close": 0.42411893606185913,
+          "close": 0.4241190552711487,
           "volume": 557100.0
         },
         {
           "date": "2001-01-01 00:00:00-05:00",
-          "close": 0.543030858039856,
+          "close": 0.5430307388305664,
           "volume": 418800.0
         },
         {
           "date": "2001-02-01 00:00:00-05:00",
-          "close": 0.4122278094291687,
+          "close": 0.412227600812912,
           "volume": 350900.0
         },
         {
           "date": "2001-03-01 00:00:00-05:00",
-          "close": 0.10900251567363739,
+          "close": 0.10900253057479858,
           "volume": 3274500.0
         },
         {
           "date": "2001-04-01 00:00:00-05:00",
-          "close": 0.12366834282875061,
+          "close": 0.12366835027933121,
           "volume": 1822200.0
         },
         {
           "date": "2001-05-01 00:00:00-04:00",
-          "close": 0.16235436499118805,
+          "close": 0.16235432028770447,
           "volume": 1625100.0
         },
         {
           "date": "2001-06-01 00:00:00-04:00",
-          "close": 0.157914936542511,
+          "close": 0.15791498124599457,
           "volume": 272900.0
         },
         {
           "date": "2001-07-01 00:00:00-04:00",
-          "close": 0.18708796799182892,
+          "close": 0.1870879977941513,
           "volume": 321700.0
         },
         {
           "date": "2001-08-01 00:00:00-04:00",
-          "close": 0.13762064278125763,
+          "close": 0.13762065768241882,
           "volume": 1455300.0
         },
         {
           "date": "2001-09-01 00:00:00-04:00",
-          "close": 0.0957636833190918,
+          "close": 0.0957636907696724,
           "volume": 1085800.0
         },
         {
           "date": "2001-10-01 00:00:00-04:00",
-          "close": 0.0773719996213913,
+          "close": 0.0773719772696495,
           "volume": 352800.0
         },
         {
           "date": "2001-11-01 00:00:00-05:00",
-          "close": 0.10083726048469543,
+          "close": 0.10083723813295364,
           "volume": 1920600.0
         },
         {
           "date": "2001-12-01 00:00:00-05:00",
-          "close": 0.10591083019971848,
+          "close": 0.10591083765029907,
           "volume": 614100.0
         },
         {
           "date": "2002-01-01 00:00:00-05:00",
-          "close": 0.08815333247184753,
+          "close": 0.08815331757068634,
           "volume": 308900.0
         },
         {
           "date": "2002-02-01 00:00:00-05:00",
-          "close": 0.08498233556747437,
+          "close": 0.08498232811689377,
           "volume": 558400.0
         },
         {
           "date": "2002-03-01 00:00:00-05:00",
-          "close": 0.08244553953409195,
+          "close": 0.08244554698467255,
           "volume": 231200.0
         },
         {
           "date": "2002-04-01 00:00:00-05:00",
-          "close": 0.07927457243204117,
+          "close": 0.07927457988262177,
           "volume": 241900.0
         },
         {
           "date": "2002-05-01 00:00:00-04:00",
-          "close": 0.07864037156105042,
+          "close": 0.07864036411046982,
           "volume": 437300.0
         },
         {
           "date": "2002-06-01 00:00:00-04:00",
-          "close": 0.07673778384923935,
+          "close": 0.07673779129981995,
           "volume": 265000.0
         },
         {
           "date": "2002-07-01 00:00:00-04:00",
-          "close": 0.07927457243204117,
+          "close": 0.07927457988262177,
           "volume": 145800.0
         },
         {
@@ -19629,32 +19629,32 @@
         },
         {
           "date": "2002-09-01 00:00:00-04:00",
-          "close": 0.057077694684267044,
+          "close": 0.05707769840955734,
           "volume": 109900.0
         },
         {
           "date": "2002-10-01 00:00:00-04:00",
-          "close": 0.07103001326322556,
+          "close": 0.07103000581264496,
           "volume": 462400.0
         },
         {
           "date": "2002-11-01 00:00:00-05:00",
-          "close": 0.08434814214706421,
+          "close": 0.0843481570482254,
           "volume": 174700.0
         },
         {
           "date": "2002-12-01 00:00:00-05:00",
-          "close": 0.07927457243204117,
+          "close": 0.07927457988262177,
           "volume": 146400.0
         },
         {
           "date": "2003-01-01 00:00:00-05:00",
-          "close": 0.08751913905143738,
+          "close": 0.0875191017985344,
           "volume": 81100.0
         },
         {
           "date": "2003-02-01 00:00:00-05:00",
-          "close": 0.08815333247184753,
+          "close": 0.08815331757068634,
           "volume": 121600.0
         },
         {
@@ -19664,7 +19664,7 @@
         },
         {
           "date": "2003-04-01 00:00:00-05:00",
-          "close": 0.12874191999435425,
+          "close": 0.12874190509319305,
           "volume": 298600.0
         },
         {
@@ -19674,17 +19674,17 @@
         },
         {
           "date": "2003-06-01 00:00:00-04:00",
-          "close": 0.16298852860927582,
+          "close": 0.16298851370811462,
           "volume": 612400.0
         },
         {
           "date": "2003-07-01 00:00:00-04:00",
-          "close": 0.23782368004322052,
+          "close": 0.2378237545490265,
           "volume": 1330600.0
         },
         {
           "date": "2003-08-01 00:00:00-04:00",
-          "close": 0.21879786252975464,
+          "close": 0.21879781782627106,
           "volume": 676100.0
         },
         {
@@ -19694,27 +19694,27 @@
         },
         {
           "date": "2003-10-01 00:00:00-04:00",
-          "close": 0.24416562914848328,
+          "close": 0.24416570365428925,
           "volume": 1230400.0
         },
         {
           "date": "2003-11-01 00:00:00-05:00",
-          "close": 0.29103726148605347,
+          "close": 0.29103732109069824,
           "volume": 2028300.0
         },
         {
           "date": "2003-12-01 00:00:00-05:00",
-          "close": 0.395073264837265,
+          "close": 0.3950732350349426,
           "volume": 11927300.0
         },
         {
           "date": "2004-01-01 00:00:00-05:00",
-          "close": 0.33844608068466187,
+          "close": 0.33844614028930664,
           "volume": 6539000.0
         },
         {
           "date": "2004-02-01 00:00:00-05:00",
-          "close": 0.3423132300376892,
+          "close": 0.3423132002353668,
           "volume": 5556500.0
         },
         {
@@ -19724,7 +19724,7 @@
         },
         {
           "date": "2004-04-01 00:00:00-05:00",
-          "close": 0.30382829904556274,
+          "close": 0.30382832884788513,
           "volume": 3823900.0
         },
         {
@@ -19744,17 +19744,17 @@
         },
         {
           "date": "2004-08-01 00:00:00-04:00",
-          "close": 0.3112553060054779,
+          "close": 0.31125524640083313,
           "volume": 1237200.0
         },
         {
           "date": "2004-09-01 00:00:00-04:00",
-          "close": 0.3024779260158539,
+          "close": 0.30247795581817627,
           "volume": 796600.0
         },
         {
           "date": "2004-10-01 00:00:00-04:00",
-          "close": 0.30315306782722473,
+          "close": 0.3031531870365143,
           "volume": 950800.0
         },
         {
@@ -19769,7 +19769,7 @@
         },
         {
           "date": "2005-01-01 00:00:00-05:00",
-          "close": 0.3294849693775177,
+          "close": 0.3294849097728729,
           "volume": 2889900.0
         },
         {
@@ -19779,32 +19779,32 @@
         },
         {
           "date": "2005-03-01 00:00:00-05:00",
-          "close": 0.27574753761291504,
+          "close": 0.2757475674152374,
           "volume": 3262900.0
         },
         {
           "date": "2005-04-01 00:00:00-05:00",
-          "close": 0.2644056975841522,
+          "close": 0.2644057273864746,
           "volume": 3681900.0
         },
         {
           "date": "2005-05-01 00:00:00-04:00",
-          "close": 0.23463352024555206,
+          "close": 0.23463355004787445,
           "volume": 969800.0
         },
         {
           "date": "2005-06-01 00:00:00-04:00",
-          "close": 0.1984815001487732,
+          "close": 0.19848155975341797,
           "volume": 2383700.0
         },
         {
           "date": "2005-07-01 00:00:00-04:00",
-          "close": 0.19635489583015442,
+          "close": 0.196354940533638,
           "volume": 1334200.0
         },
         {
           "date": "2005-08-01 00:00:00-04:00",
-          "close": 0.2112410068511963,
+          "close": 0.21124105155467987,
           "volume": 1796000.0
         },
         {
@@ -19814,7 +19814,7 @@
         },
         {
           "date": "2005-10-01 00:00:00-04:00",
-          "close": 0.1885574609041214,
+          "close": 0.1885574460029602,
           "volume": 866300.0
         },
         {
@@ -19829,32 +19829,32 @@
         },
         {
           "date": "2006-01-01 00:00:00-05:00",
-          "close": 0.23392462730407715,
+          "close": 0.23392464220523834,
           "volume": 2556300.0
         },
         {
           "date": "2006-02-01 00:00:00-05:00",
-          "close": 0.22612716257572174,
+          "close": 0.22612714767456055,
           "volume": 1162900.0
         },
         {
           "date": "2006-03-01 00:00:00-05:00",
-          "close": 0.23077861964702606,
+          "close": 0.23077858984470367,
           "volume": 2884200.0
         },
         {
           "date": "2006-04-01 00:00:00-05:00",
-          "close": 0.23374687135219574,
+          "close": 0.23374682664871216,
           "volume": 1349700.0
         },
         {
           "date": "2006-05-01 00:00:00-04:00",
-          "close": 0.21222727000713348,
+          "close": 0.21222729980945587,
           "volume": 972000.0
         },
         {
           "date": "2006-06-01 00:00:00-04:00",
-          "close": 0.19219186902046204,
+          "close": 0.19219183921813965,
           "volume": 1245800.0
         },
         {
@@ -19864,17 +19864,17 @@
         },
         {
           "date": "2006-08-01 00:00:00-04:00",
-          "close": 0.18996568024158478,
+          "close": 0.1899656355381012,
           "volume": 616600.0
         },
         {
           "date": "2006-09-01 00:00:00-04:00",
-          "close": 0.1944180130958557,
+          "close": 0.19441799819469452,
           "volume": 899900.0
         },
         {
           "date": "2006-10-01 00:00:00-04:00",
-          "close": 0.19887033104896545,
+          "close": 0.19887034595012665,
           "volume": 1058300.0
         },
         {
@@ -19889,17 +19889,17 @@
         },
         {
           "date": "2007-01-01 00:00:00-05:00",
-          "close": 0.1973862648010254,
+          "close": 0.19738627970218658,
           "volume": 598800.0
         },
         {
           "date": "2007-02-01 00:00:00-05:00",
-          "close": 0.21742168068885803,
+          "close": 0.21742169559001923,
           "volume": 2050300.0
         },
         {
           "date": "2007-03-01 00:00:00-05:00",
-          "close": 0.22214479744434357,
+          "close": 0.22214481234550476,
           "volume": 918100.0
         },
         {
@@ -19924,107 +19924,107 @@
         },
         {
           "date": "2007-08-01 00:00:00-04:00",
-          "close": 0.21259018778800964,
+          "close": 0.21259023249149323,
           "volume": 825400.0
         },
         {
           "date": "2007-09-01 00:00:00-04:00",
-          "close": 0.19985070824623108,
+          "close": 0.19985075294971466,
           "volume": 643800.0
         },
         {
           "date": "2007-10-01 00:00:00-04:00",
-          "close": 0.19109228253364563,
+          "close": 0.1910923272371292,
           "volume": 1001300.0
         },
         {
           "date": "2007-11-01 00:00:00-04:00",
-          "close": 0.18472254276275635,
+          "close": 0.18472258746623993,
           "volume": 1171100.0
         },
         {
           "date": "2007-12-01 00:00:00-05:00",
-          "close": 0.17676042020320892,
+          "close": 0.17676036059856415,
           "volume": 1160700.0
         },
         {
           "date": "2008-01-01 00:00:00-05:00",
-          "close": 0.17994526028633118,
+          "close": 0.17994524538516998,
           "volume": 1318300.0
         },
         {
           "date": "2008-02-01 00:00:00-05:00",
-          "close": 0.13217215240001678,
+          "close": 0.13217221200466156,
           "volume": 1256100.0
         },
         {
           "date": "2008-03-01 00:00:00-05:00",
-          "close": 0.11127915978431702,
+          "close": 0.11127917468547821,
           "volume": 1355800.0
         },
         {
           "date": "2008-04-01 00:00:00-04:00",
-          "close": 0.1121988371014595,
+          "close": 0.1121988296508789,
           "volume": 1321700.0
         },
         {
           "date": "2008-05-01 00:00:00-04:00",
-          "close": 0.11127915978431702,
+          "close": 0.11127917468547821,
           "volume": 1116200.0
         },
         {
           "date": "2008-06-01 00:00:00-04:00",
-          "close": 0.09564490616321564,
+          "close": 0.09564489871263504,
           "volume": 1899900.0
         },
         {
           "date": "2008-07-01 00:00:00-04:00",
-          "close": 0.09748422354459763,
+          "close": 0.09748420119285583,
           "volume": 265900.0
         },
         {
           "date": "2008-08-01 00:00:00-04:00",
-          "close": 0.09656457602977753,
+          "close": 0.09656455367803574,
           "volume": 1857600.0
         },
         {
           "date": "2008-09-01 00:00:00-04:00",
-          "close": 0.10024324059486389,
+          "close": 0.1002432256937027,
           "volume": 655800.0
         },
         {
           "date": "2008-10-01 00:00:00-04:00",
-          "close": 0.09196624904870987,
+          "close": 0.09196625649929047,
           "volume": 290200.0
         },
         {
           "date": "2008-11-01 00:00:00-04:00",
-          "close": 0.0864482969045639,
+          "close": 0.08644828200340271,
           "volume": 687000.0
         },
         {
           "date": "2008-12-01 00:00:00-05:00",
-          "close": 0.07725165784358978,
+          "close": 0.07725164294242859,
           "volume": 1972900.0
         },
         {
           "date": "2009-01-01 00:00:00-05:00",
-          "close": 0.06621571630239487,
+          "close": 0.06621570885181427,
           "volume": 367400.0
         },
         {
           "date": "2009-02-01 00:00:00-05:00",
-          "close": 0.05609941855072975,
+          "close": 0.05609941482543945,
           "volume": 747800.0
         },
         {
           "date": "2009-03-01 00:00:00-05:00",
-          "close": 0.07357300817966461,
+          "close": 0.07357298582792282,
           "volume": 517300.0
         },
         {
           "date": "2009-04-01 00:00:00-04:00",
-          "close": 0.08920726180076599,
+          "close": 0.08920727670192719,
           "volume": 141900.0
         },
         {
@@ -20034,12 +20034,12 @@
         },
         {
           "date": "2009-06-01 00:00:00-04:00",
-          "close": 0.09012691676616669,
+          "close": 0.09012693166732788,
           "volume": 623300.0
         },
         {
           "date": "2009-07-01 00:00:00-04:00",
-          "close": 0.09288591891527176,
+          "close": 0.09288592636585236,
           "volume": 401500.0
         },
         {
@@ -20049,37 +20049,37 @@
         },
         {
           "date": "2009-09-01 00:00:00-04:00",
-          "close": 0.13427075743675232,
+          "close": 0.13427072763442993,
           "volume": 2240900.0
         },
         {
           "date": "2009-10-01 00:00:00-04:00",
-          "close": 0.13151177763938904,
+          "close": 0.13151171803474426,
           "volume": 419600.0
         },
         {
           "date": "2009-11-01 00:00:00-04:00",
-          "close": 0.1508246511220932,
+          "close": 0.1508246809244156,
           "volume": 1234800.0
         },
         {
           "date": "2009-12-01 00:00:00-05:00",
-          "close": 0.16602617502212524,
+          "close": 0.16602616012096405,
           "volume": 8640500.0
         },
         {
           "date": "2010-01-01 00:00:00-05:00",
-          "close": 0.19994546473026276,
+          "close": 0.19994543492794037,
           "volume": 1931800.0
         },
         {
           "date": "2010-02-01 00:00:00-05:00",
-          "close": 0.23565001785755157,
+          "close": 0.23565004765987396,
           "volume": 1113900.0
         },
         {
           "date": "2010-03-01 00:00:00-05:00",
-          "close": 0.3502832055091858,
+          "close": 0.35028329491615295,
           "volume": 3838300.0
         },
         {
@@ -20089,7 +20089,7 @@
         },
         {
           "date": "2010-05-01 00:00:00-04:00",
-          "close": 0.4563690721988678,
+          "close": 0.45636898279190063,
           "volume": 2922600.0
         },
         {
@@ -20099,32 +20099,32 @@
         },
         {
           "date": "2010-07-01 00:00:00-04:00",
-          "close": 0.386312335729599,
+          "close": 0.38631242513656616,
           "volume": 821400.0
         },
         {
           "date": "2010-08-01 00:00:00-04:00",
-          "close": 0.3642945885658264,
+          "close": 0.36429455876350403,
           "volume": 931300.0
         },
         {
           "date": "2010-09-01 00:00:00-04:00",
-          "close": 0.384310781955719,
+          "close": 0.3843107521533966,
           "volume": 430100.0
         },
         {
           "date": "2010-10-01 00:00:00-04:00",
-          "close": 0.45036423206329346,
+          "close": 0.45036420226097107,
           "volume": 815300.0
         },
         {
           "date": "2010-11-01 00:00:00-04:00",
-          "close": 0.4583706259727478,
+          "close": 0.4583706855773926,
           "volume": 1263800.0
         },
         {
           "date": "2010-12-01 00:00:00-05:00",
-          "close": 0.5004046559333801,
+          "close": 0.5004045963287354,
           "volume": 887700.0
         },
         {
@@ -20139,22 +20139,22 @@
         },
         {
           "date": "2011-03-01 00:00:00-05:00",
-          "close": 0.7335802316665649,
+          "close": 0.7335801124572754,
           "volume": 2764200.0
         },
         {
           "date": "2011-04-01 00:00:00-04:00",
-          "close": 0.7645143270492554,
+          "close": 0.7645144462585449,
           "volume": 3077400.0
         },
         {
           "date": "2011-05-01 00:00:00-04:00",
-          "close": 0.7379993200302124,
+          "close": 0.7379993796348572,
           "volume": 2645600.0
         },
         {
           "date": "2011-06-01 00:00:00-04:00",
-          "close": 0.6010054349899292,
+          "close": 0.6010055541992188,
           "volume": 2089200.0
         },
         {
@@ -20169,57 +20169,57 @@
         },
         {
           "date": "2011-09-01 00:00:00-04:00",
-          "close": 0.3844667375087738,
+          "close": 0.3844667673110962,
           "volume": 1023800.0
         },
         {
           "date": "2011-10-01 00:00:00-04:00",
-          "close": 0.4330774247646332,
+          "close": 0.43307754397392273,
           "volume": 741300.0
         },
         {
           "date": "2011-11-01 00:00:00-04:00",
-          "close": 0.415400892496109,
+          "close": 0.4154008626937866,
           "volume": 687200.0
         },
         {
           "date": "2011-12-01 00:00:00-05:00",
-          "close": 0.40877214074134827,
+          "close": 0.40877217054367065,
           "volume": 649300.0
         },
         {
           "date": "2012-01-01 00:00:00-05:00",
-          "close": 0.5391373038291931,
+          "close": 0.5391373634338379,
           "volume": 964700.0
         },
         {
           "date": "2012-02-01 00:00:00-05:00",
-          "close": 0.5126222968101501,
+          "close": 0.5126223564147949,
           "volume": 1681300.0
         },
         {
           "date": "2012-03-01 00:00:00-05:00",
-          "close": 0.4529637396335602,
+          "close": 0.4529637098312378,
           "volume": 1977100.0
         },
         {
           "date": "2012-04-01 00:00:00-04:00",
-          "close": 0.4333760738372803,
+          "close": 0.43337613344192505,
           "volume": 817500.0
         },
         {
           "date": "2012-05-01 00:00:00-04:00",
-          "close": 0.4088915288448334,
+          "close": 0.40889161825180054,
           "volume": 656300.0
         },
         {
           "date": "2012-06-01 00:00:00-04:00",
-          "close": 0.4480668306350708,
+          "close": 0.4480668604373932,
           "volume": 518900.0
         },
         {
           "date": "2012-07-01 00:00:00-04:00",
-          "close": 0.41378846764564514,
+          "close": 0.41378849744796753,
           "volume": 390500.0
         },
         {
@@ -20229,22 +20229,22 @@
         },
         {
           "date": "2012-09-01 00:00:00-04:00",
-          "close": 0.4701029062271118,
+          "close": 0.47010287642478943,
           "volume": 625500.0
         },
         {
           "date": "2012-10-01 00:00:00-04:00",
-          "close": 0.48969048261642456,
+          "close": 0.4896905720233917,
           "volume": 478700.0
         },
         {
           "date": "2012-11-01 00:00:00-04:00",
-          "close": 0.47499972581863403,
+          "close": 0.4749997556209564,
           "volume": 570100.0
         },
         {
           "date": "2012-12-01 00:00:00-05:00",
-          "close": 0.48969048261642456,
+          "close": 0.4896905720233917,
           "volume": 414800.0
         },
         {
@@ -20259,7 +20259,7 @@
         },
         {
           "date": "2013-03-01 00:00:00-05:00",
-          "close": 0.5120437741279602,
+          "close": 0.5120437145233154,
           "volume": 1487100.0
         },
         {
@@ -20269,32 +20269,32 @@
         },
         {
           "date": "2013-05-01 00:00:00-04:00",
-          "close": 0.5065378546714783,
+          "close": 0.506537914276123,
           "volume": 901100.0
         },
         {
           "date": "2013-06-01 00:00:00-04:00",
-          "close": 0.4735026955604553,
+          "close": 0.4735027551651001,
           "volume": 535200.0
         },
         {
           "date": "2013-07-01 00:00:00-04:00",
-          "close": 0.49552613496780396,
+          "close": 0.4955262541770935,
           "volume": 310100.0
         },
         {
           "date": "2013-08-01 00:00:00-04:00",
-          "close": 0.4652440547943115,
+          "close": 0.46524399518966675,
           "volume": 827300.0
         },
         {
           "date": "2013-09-01 00:00:00-04:00",
-          "close": 0.459738165140152,
+          "close": 0.45973822474479675,
           "volume": 629400.0
         },
         {
           "date": "2013-10-01 00:00:00-04:00",
-          "close": 0.459738165140152,
+          "close": 0.45973822474479675,
           "volume": 622700.0
         },
         {
@@ -20304,42 +20304,42 @@
         },
         {
           "date": "2013-12-01 00:00:00-05:00",
-          "close": 0.5533375144004822,
+          "close": 0.553337574005127,
           "volume": 1107500.0
         },
         {
           "date": "2014-01-01 00:00:00-05:00",
-          "close": 0.580866813659668,
+          "close": 0.5808667540550232,
           "volume": 1945400.0
         },
         {
           "date": "2014-02-01 00:00:00-05:00",
-          "close": 0.6028902530670166,
+          "close": 0.602890133857727,
           "volume": 859100.0
         },
         {
           "date": "2014-03-01 00:00:00-05:00",
-          "close": 0.5864784717559814,
+          "close": 0.5864785313606262,
           "volume": 2819100.0
         },
         {
           "date": "2014-04-01 00:00:00-04:00",
-          "close": 0.5741962790489197,
+          "close": 0.5741962194442749,
           "volume": 837200.0
         },
         {
           "date": "2014-05-01 00:00:00-04:00",
-          "close": 0.663242757320404,
+          "close": 0.6632426977157593,
           "volume": 1196500.0
         },
         {
           "date": "2014-06-01 00:00:00-04:00",
-          "close": 0.7246540188789368,
+          "close": 0.7246541380882263,
           "volume": 1170700.0
         },
         {
           "date": "2014-07-01 00:00:00-04:00",
-          "close": 0.7369362711906433,
+          "close": 0.7369363903999329,
           "volume": 1182400.0
         },
         {
@@ -20349,17 +20349,17 @@
         },
         {
           "date": "2014-09-01 00:00:00-04:00",
-          "close": 0.9457348585128784,
+          "close": 0.945734977722168,
           "volume": 2653500.0
         },
         {
           "date": "2014-10-01 00:00:00-04:00",
-          "close": 0.9180998206138611,
+          "close": 0.9180998802185059,
           "volume": 1358800.0
         },
         {
           "date": "2014-11-01 00:00:00-04:00",
-          "close": 1.2527917623519897,
+          "close": 1.2527920007705688,
           "volume": 11008100.0
         },
         {
@@ -20374,22 +20374,22 @@
         },
         {
           "date": "2015-02-01 00:00:00-05:00",
-          "close": 1.1207573413848877,
+          "close": 1.1207572221755981,
           "volume": 2966800.0
         },
         {
           "date": "2015-03-01 00:00:00-05:00",
-          "close": 1.0629922151565552,
+          "close": 1.0629923343658447,
           "volume": 4304700.0
         },
         {
           "date": "2015-04-01 00:00:00-04:00",
-          "close": 0.9297015070915222,
+          "close": 0.9297016859054565,
           "volume": 3027700.0
         },
         {
           "date": "2015-05-01 00:00:00-04:00",
-          "close": 0.8363983631134033,
+          "close": 0.8363983035087585,
           "volume": 3278700.0
         },
         {
@@ -20399,12 +20399,12 @@
         },
         {
           "date": "2015-07-01 00:00:00-04:00",
-          "close": 0.9763534665107727,
+          "close": 0.9763535857200623,
           "volume": 1535000.0
         },
         {
           "date": "2015-08-01 00:00:00-04:00",
-          "close": 0.8930469155311584,
+          "close": 0.8930468559265137,
           "volume": 1266000.0
         },
         {
@@ -20414,27 +20414,27 @@
         },
         {
           "date": "2015-10-01 00:00:00-04:00",
-          "close": 0.8597240447998047,
+          "close": 0.859724223613739,
           "volume": 926500.0
         },
         {
           "date": "2015-11-01 00:00:00-04:00",
-          "close": 0.9097080826759338,
+          "close": 0.9097081422805786,
           "volume": 654200.0
         },
         {
           "date": "2015-12-01 00:00:00-05:00",
-          "close": 0.843062698841095,
+          "close": 0.8430627584457397,
           "volume": 1300100.0
         },
         {
           "date": "2016-01-01 00:00:00-05:00",
-          "close": 0.7864143252372742,
+          "close": 0.786414384841919,
           "volume": 914900.0
         },
         {
           "date": "2016-02-01 00:00:00-05:00",
-          "close": 0.7964111566543579,
+          "close": 0.7964112162590027,
           "volume": 1083100.0
         },
         {
@@ -20449,7 +20449,7 @@
         },
         {
           "date": "2016-05-01 00:00:00-04:00",
-          "close": 0.764754593372345,
+          "close": 0.7647546529769897,
           "volume": 645800.0
         },
         {
@@ -20459,22 +20459,22 @@
         },
         {
           "date": "2016-07-01 00:00:00-04:00",
-          "close": 0.7834985852241516,
+          "close": 0.7834985256195068,
           "volume": 394100.0
         },
         {
           "date": "2016-08-01 00:00:00-04:00",
-          "close": 0.8097401857376099,
+          "close": 0.8097402453422546,
           "volume": 745500.0
         },
         {
           "date": "2016-09-01 00:00:00-04:00",
-          "close": 0.8134889006614685,
+          "close": 0.8134890198707581,
           "volume": 761200.0
         },
         {
           "date": "2016-10-01 00:00:00-04:00",
-          "close": 0.8547257781028748,
+          "close": 0.85472571849823,
           "volume": 673800.0
         },
         {
@@ -20484,67 +20484,67 @@
         },
         {
           "date": "2016-12-01 00:00:00-05:00",
-          "close": 0.9222041368484497,
+          "close": 0.9222040772438049,
           "volume": 595100.0
         },
         {
           "date": "2017-01-01 00:00:00-05:00",
-          "close": 0.9709385633468628,
+          "close": 0.9709383845329285,
           "volume": 517600.0
         },
         {
           "date": "2017-02-01 00:00:00-05:00",
-          "close": 1.0234216451644897,
+          "close": 1.0234215259552002,
           "volume": 1111900.0
         },
         {
           "date": "2017-03-01 00:00:00-05:00",
-          "close": 1.0243842601776123,
+          "close": 1.0243843793869019,
           "volume": 2976400.0
         },
         {
           "date": "2017-04-01 00:00:00-04:00",
-          "close": 1.0370310544967651,
+          "close": 1.0370311737060547,
           "volume": 584000.0
         },
         {
           "date": "2017-05-01 00:00:00-04:00",
-          "close": 1.049677848815918,
+          "close": 1.0496777296066284,
           "volume": 642600.0
         },
         {
           "date": "2017-06-01 00:00:00-04:00",
-          "close": 1.0581090450286865,
+          "close": 1.058108925819397,
           "volume": 414300.0
         },
         {
           "date": "2017-07-01 00:00:00-04:00",
-          "close": 1.041246771812439,
+          "close": 1.0412466526031494,
           "volume": 599100.0
         },
         {
           "date": "2017-08-01 00:00:00-04:00",
-          "close": 1.0243842601776123,
+          "close": 1.0243843793869019,
           "volume": 536500.0
         },
         {
           "date": "2017-09-01 00:00:00-04:00",
-          "close": 1.0918335914611816,
+          "close": 1.091833472251892,
           "volume": 526000.0
         },
         {
           "date": "2017-10-01 00:00:00-04:00",
-          "close": 1.1339892148971558,
+          "close": 1.1339893341064453,
           "volume": 969000.0
         },
         {
           "date": "2017-11-01 00:00:00-04:00",
-          "close": 1.129773736000061,
+          "close": 1.1297736167907715,
           "volume": 472500.0
         },
         {
           "date": "2017-12-01 00:00:00-05:00",
-          "close": 1.16771399974823,
+          "close": 1.1677138805389404,
           "volume": 643800.0
         },
         {
@@ -20554,17 +20554,17 @@
         },
         {
           "date": "2018-02-01 00:00:00-05:00",
-          "close": 1.1044803857803345,
+          "close": 1.1044801473617554,
           "volume": 715500.0
         },
         {
           "date": "2018-03-01 00:00:00-05:00",
-          "close": 1.0471343994140625,
+          "close": 1.047134518623352,
           "volume": 1580100.0
         },
         {
           "date": "2018-04-01 00:00:00-04:00",
-          "close": 1.0471343994140625,
+          "close": 1.047134518623352,
           "volume": 872000.0
         },
         {
@@ -20574,47 +20574,47 @@
         },
         {
           "date": "2018-06-01 00:00:00-04:00",
-          "close": 1.028181791305542,
+          "close": 1.0281819105148315,
           "volume": 983800.0
         },
         {
           "date": "2018-07-01 00:00:00-04:00",
-          "close": 1.0187054872512817,
+          "close": 1.0187056064605713,
           "volume": 624300.0
         },
         {
           "date": "2018-08-01 00:00:00-04:00",
-          "close": 1.1182068586349487,
+          "close": 1.1182069778442383,
           "volume": 538400.0
         },
         {
           "date": "2018-09-01 00:00:00-04:00",
-          "close": 1.0992542505264282,
+          "close": 1.0992543697357178,
           "volume": 413600.0
         },
         {
           "date": "2018-10-01 00:00:00-04:00",
-          "close": 1.0613489151000977,
+          "close": 1.0613490343093872,
           "volume": 477300.0
         },
         {
           "date": "2018-11-01 00:00:00-04:00",
-          "close": 1.0803015232086182,
+          "close": 1.0803016424179077,
           "volume": 385800.0
         },
         {
           "date": "2018-12-01 00:00:00-05:00",
-          "close": 1.0803015232086182,
+          "close": 1.0803016424179077,
           "volume": 506100.0
         },
         {
           "date": "2019-01-01 00:00:00-05:00",
-          "close": 1.1655884981155396,
+          "close": 1.1655887365341187,
           "volume": 467300.0
         },
         {
           "date": "2019-02-01 00:00:00-05:00",
-          "close": 1.1655884981155396,
+          "close": 1.1655887365341187,
           "volume": 460100.0
         },
         {
@@ -20634,7 +20634,7 @@
         },
         {
           "date": "2019-06-01 00:00:00-04:00",
-          "close": 1.1849840879440308,
+          "close": 1.1849842071533203,
           "volume": 428800.0
         },
         {
@@ -20659,17 +20659,17 @@
         },
         {
           "date": "2019-11-01 00:00:00-04:00",
-          "close": 1.3125160932540894,
+          "close": 1.3125159740447998,
           "volume": 582000.0
         },
         {
           "date": "2019-12-01 00:00:00-05:00",
-          "close": 1.2806332111358643,
+          "close": 1.2806330919265747,
           "volume": 589900.0
         },
         {
           "date": "2020-01-01 00:00:00-05:00",
-          "close": 1.3815958499908447,
+          "close": 1.3815957307815552,
           "volume": 826400.0
         },
         {
@@ -20694,12 +20694,12 @@
         },
         {
           "date": "2020-06-01 00:00:00-04:00",
-          "close": 1.2646915912628174,
+          "close": 1.2646914720535278,
           "volume": 793100.0
         },
         {
           "date": "2020-07-01 00:00:00-04:00",
-          "close": 1.2345798015594482,
+          "close": 1.2345799207687378,
           "volume": 506500.0
         },
         {
@@ -20714,12 +20714,12 @@
         },
         {
           "date": "2020-10-01 00:00:00-04:00",
-          "close": 1.3249150514602661,
+          "close": 1.3249149322509766,
           "volume": 570000.0
         },
         {
           "date": "2020-11-01 00:00:00-04:00",
-          "close": 1.4634288549423218,
+          "close": 1.4634287357330322,
           "volume": 593800.0
         },
         {
@@ -20734,7 +20734,7 @@
         },
         {
           "date": "2021-02-01 00:00:00-05:00",
-          "close": 1.8187469244003296,
+          "close": 1.81874680519104,
           "volume": 2009200.0
         },
         {
@@ -20744,12 +20744,12 @@
         },
         {
           "date": "2021-04-01 00:00:00-04:00",
-          "close": 1.955557942390442,
+          "close": 1.9555580615997314,
           "volume": 1192000.0
         },
         {
           "date": "2021-05-01 00:00:00-04:00",
-          "close": 2.0343053340911865,
+          "close": 2.0343050956726074,
           "volume": 1008600.0
         },
         {
@@ -20769,7 +20769,7 @@
         },
         {
           "date": "2021-09-01 00:00:00-04:00",
-          "close": 2.0671164989471436,
+          "close": 2.0671167373657227,
           "volume": 535900.0
         },
         {
@@ -20789,32 +20789,32 @@
         },
         {
           "date": "2022-01-01 00:00:00-05:00",
-          "close": 1.9883694648742676,
+          "close": 1.9883692264556885,
           "volume": 615100.0
         },
         {
           "date": "2022-02-01 00:00:00-05:00",
-          "close": 1.955557942390442,
+          "close": 1.9555580615997314,
           "volume": 629600.0
         },
         {
           "date": "2022-03-01 00:00:00-05:00",
-          "close": 2.0916364192962646,
+          "close": 2.0916366577148438,
           "volume": 1383800.0
         },
         {
           "date": "2022-04-01 00:00:00-04:00",
-          "close": 1.8417819738388062,
+          "close": 1.8417822122573853,
           "volume": 708700.0
         },
         {
           "date": "2022-05-01 00:00:00-04:00",
-          "close": 1.870336890220642,
+          "close": 1.8703367710113525,
           "volume": 756500.0
         },
         {
           "date": "2022-06-01 00:00:00-04:00",
-          "close": 1.699008584022522,
+          "close": 1.6990084648132324,
           "volume": 608000.0
         },
         {
@@ -20824,7 +20824,7 @@
         },
         {
           "date": "2022-08-01 00:00:00-04:00",
-          "close": 1.699008584022522,
+          "close": 1.6990084648132324,
           "volume": 825500.0
         },
         {
@@ -20839,7 +20839,7 @@
         },
         {
           "date": "2022-11-01 00:00:00-04:00",
-          "close": 1.5633734464645386,
+          "close": 1.563373327255249,
           "volume": 480600.0
         },
         {
@@ -20854,7 +20854,7 @@
         },
         {
           "date": "2023-02-01 00:00:00-05:00",
-          "close": 1.684730887413025,
+          "close": 1.684731125831604,
           "volume": 449700.0
         },
         {
@@ -21084,8 +21084,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 1.225000023841858,
-          "volume": 1169065.0
+          "close": 1.2400000095367432,
+          "volume": 1224876.0
         }
       ],
       "income_statement": [
@@ -21925,7 +21925,7 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 23949010,
+        "market_cap": 24242264,
         "enterprise_value": 11533520,
         "short_ratio": 1.13,
         "short_percent_of_float": 0.0053,
@@ -21934,7 +21934,7 @@
         "sector": "Technology",
         "industry": "Software - Application",
         "trailing_pe": null,
-        "price_to_book": 1.1688932,
+        "price_to_book": 1.1832061,
         "gross_margins": 0.55906,
         "profit_margins": -0.015470001,
         "revenue_growth": -0.097
@@ -22525,21 +22525,21 @@
     "yfinance": {
       "ticker": "KCLHF",
       "info": {
-        "website": null,
-        "longName": "Kingsoft Cloud Holdings Limited",
-        "totalRevenue": null,
-        "sector": null,
-        "longBusinessSummary": null,
-        "fullTimeEmployees": null,
-        "industry": null,
-        "grossProfits": null,
-        "ebitda": null,
-        "freeCashflow": null,
         "shortName": null,
-        "enterpriseValue": null,
         "symbol": "KCLHF",
+        "totalRevenue": null,
+        "ebitda": null,
+        "grossProfits": null,
+        "industry": null,
+        "country": null,
+        "website": null,
+        "freeCashflow": null,
         "marketCap": 1614149120,
-        "country": null
+        "enterpriseValue": null,
+        "fullTimeEmployees": null,
+        "longBusinessSummary": null,
+        "longName": "Kingsoft Cloud Holdings Limited",
+        "sector": null
       },
       "history": [
         {
@@ -24009,21 +24009,21 @@
     "yfinance": {
       "ticker": "DDC",
       "info": {
-        "website": "https://ir.ddc.xyz",
-        "longName": "DDC Enterprise Limited",
-        "totalRevenue": 309403968,
-        "sector": "Consumer Defensive",
-        "longBusinessSummary": "DDC Enterprise Limited, together with its subsidiaries, provides ready-to-cook, ready-to-heat, and ready-to-eat plant-based meal products under the DayDayCook brand in Mainland China, Hong Kong, and the United States. It also offers advertising services, including the production and online publishing of promotional videos, advertising placements on the company's website channels, and offline promotions; third-party branded food products; cooking classes; and content streaming and product marketplace services. In addition, the company involves Bitcoin treasury activities. The company sells its products through third-party e-commerce platforms, distributors, and offline retail chains and supermarkets. DDC Enterprise Limited was incorporated in 2012 and is based in New York, New York.",
-        "fullTimeEmployees": 42,
-        "industry": "Packaged Foods",
-        "grossProfits": 100062552,
-        "ebitda": -72355136,
-        "freeCashflow": null,
         "shortName": "DDC Enterprise Limited",
-        "enterpriseValue": 137304144,
         "symbol": "DDC",
-        "marketCap": 7437100,
-        "country": "United States"
+        "totalRevenue": 309403968,
+        "ebitda": -72355136,
+        "grossProfits": 100062552,
+        "industry": "Packaged Foods",
+        "country": "United States",
+        "website": "https://ir.ddc.xyz",
+        "freeCashflow": null,
+        "marketCap": 7849182,
+        "enterpriseValue": 137474784,
+        "fullTimeEmployees": 42,
+        "longBusinessSummary": "DDC Enterprise Limited, together with its subsidiaries, provides ready-to-cook, ready-to-heat, and ready-to-eat plant-based meal products under the DayDayCook brand in Mainland China, Hong Kong, and the United States. It also offers advertising services, including the production and online publishing of promotional videos, advertising placements on the company's website channels, and offline promotions; third-party branded food products; cooking classes; and content streaming and product marketplace services. In addition, the company involves Bitcoin treasury activities. The company sells its products through third-party e-commerce platforms, distributors, and offline retail chains and supermarkets. DDC Enterprise Limited was incorporated in 2012 and is based in New York, New York.",
+        "longName": "DDC Enterprise Limited",
+        "sector": "Consumer Defensive"
       },
       "history": [
         {
@@ -24213,8 +24213,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 0.8716999888420105,
-          "volume": 68674855.0
+          "close": 0.9200000166893005,
+          "volume": 68807082.0
         }
       ],
       "income_statement": [
@@ -25309,8 +25309,8 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 7437100,
-        "enterprise_value": 137304144,
+        "market_cap": 7849182,
+        "enterprise_value": 137474784,
         "short_ratio": 0.1,
         "short_percent_of_float": 0.0514,
         "held_percent_institutions": 0.03667,
@@ -25318,7 +25318,7 @@
         "sector": "Consumer Defensive",
         "industry": "Packaged Foods",
         "trailing_pe": null,
-        "price_to_book": 0.030131236,
+        "price_to_book": 0.031800777,
         "gross_margins": 0.3234,
         "profit_margins": 0.07834,
         "revenue_growth": 0.14
@@ -25466,21 +25466,21 @@
     "yfinance": {
       "ticker": "BGM",
       "info": {
-        "website": "https://www.bgmgroupltd.com",
-        "longName": "BGM Group Ltd.",
-        "totalRevenue": 47903456,
-        "sector": "Healthcare",
-        "longBusinessSummary": "BGM Group Ltd., through its subsidiaries, operates as a pharmaceutical and chemical company in China. The company operates through Diversified Pharmaceutical and Allied Products; AI Solution; and Insurance Business segments. It offers oxytetracycline products, including Qilian Shan oxytetracycline tablets to prevent and treat a range of diseases in chickens, turkeys, cattle, swine, and human; and Qilian Shan oxytetracycline active pharmaceutical ingredients, which are used by pharmaceutical companies in the manufacturing of medications that use oxytetracycline as an active ingredient. The company also provides licorice products, such as Gan Di Xin, a antitussive and expectorant medicine made from raw licorice materials; Qilian Shan licorice extract, an ingredient for pharmaceutical companies to manufacture traditional licorice tablets; and Qilian Shan licorice liquid extract, an ingredient for medical preparation companies to produce compound licorice oral solutions. In addition, it offers traditional Chinese medicine derivatives products comprising Ahan antibacterial paste that is used to treat refractory chronic skin diseases; heparin products, including heparin sodium preparation, an ingredient for pharmaceutical companies to produce medications used in treating cardiovascular diseases, cerebrovascular diseases, and hemodialysis; and sausage casings, such as Zhu Xiaochang sausage casings for culinary purposes. Further, the company provides Fertilizer products comprising Xiongguan organic fertilizers to improve crop yield, increase soil's chemical properties, and reduce soil compaction; and Xiongguan organic-inorganic compound fertilizers for plant growth. Additionally, it focuses on the AI-driven commercialization of DuXiaoBao platform to provide comprehensive and professional AI solutions and intelligent robot services for insurance companies, insurance brokers, and consumers. BGM Group Ltd. is based in Chengdu, China.",
-        "fullTimeEmployees": null,
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "grossProfits": 8107580,
-        "ebitda": -9248076,
-        "freeCashflow": 11236709,
         "shortName": "BGM Group Ltd.",
-        "enterpriseValue": 48971908,
         "symbol": "BGM",
-        "marketCap": 111506832,
-        "country": "China"
+        "totalRevenue": 47903456,
+        "ebitda": -9248076,
+        "grossProfits": 8107580,
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "country": "China",
+        "website": "https://www.bgmgroupltd.com",
+        "freeCashflow": 11236709,
+        "marketCap": 113509944,
+        "enterpriseValue": 48002228,
+        "fullTimeEmployees": null,
+        "longBusinessSummary": "BGM Group Ltd., through its subsidiaries, operates as a pharmaceutical and chemical company in China. The company operates through Diversified Pharmaceutical and Allied Products; AI Solution; and Insurance Business segments. It offers oxytetracycline products, including Qilian Shan oxytetracycline tablets to prevent and treat a range of diseases in chickens, turkeys, cattle, swine, and human; and Qilian Shan oxytetracycline active pharmaceutical ingredients, which are used by pharmaceutical companies in the manufacturing of medications that use oxytetracycline as an active ingredient. The company also provides licorice products, such as Gan Di Xin, a antitussive and expectorant medicine made from raw licorice materials; Qilian Shan licorice extract, an ingredient for pharmaceutical companies to manufacture traditional licorice tablets; and Qilian Shan licorice liquid extract, an ingredient for medical preparation companies to produce compound licorice oral solutions. In addition, it offers traditional Chinese medicine derivatives products comprising Ahan antibacterial paste that is used to treat refractory chronic skin diseases; heparin products, including heparin sodium preparation, an ingredient for pharmaceutical companies to produce medications used in treating cardiovascular diseases, cerebrovascular diseases, and hemodialysis; and sausage casings, such as Zhu Xiaochang sausage casings for culinary purposes. Further, the company provides Fertilizer products comprising Xiongguan organic fertilizers to improve crop yield, increase soil's chemical properties, and reduce soil compaction; and Xiongguan organic-inorganic compound fertilizers for plant growth. Additionally, it focuses on the AI-driven commercialization of DuXiaoBao platform to provide comprehensive and professional AI solutions and intelligent robot services for insurance companies, insurance brokers, and consumers. BGM Group Ltd. is based in Chengdu, China.",
+        "longName": "BGM Group Ltd.",
+        "sector": "Healthcare"
       },
       "history": [
         {
@@ -25840,8 +25840,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 8.350000381469727,
-          "volume": 11753.0
+          "close": 8.5,
+          "volume": 11920.0
         }
       ],
       "income_statement": [
@@ -26655,8 +26655,8 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 111506832,
-        "enterprise_value": 48971908,
+        "market_cap": 113509944,
+        "enterprise_value": 48002228,
         "short_ratio": 8.02,
         "short_percent_of_float": 0.00059999997,
         "held_percent_institutions": 0.00048000002,
@@ -26664,7 +26664,7 @@
         "sector": "Healthcare",
         "industry": "Drug Manufacturers - Specialty & Generic",
         "trailing_pe": null,
-        "price_to_book": 0.14021832,
+        "price_to_book": 0.1427372,
         "gross_margins": 0.16925,
         "profit_margins": -0.44223,
         "revenue_growth": 0.698
@@ -26873,31 +26873,31 @@
     "yfinance": {
       "ticker": "CAMT",
       "info": {
-        "website": "https://www.camtek.com",
-        "longName": "Camtek Ltd.",
-        "totalRevenue": 544320000,
-        "sector": "Technology",
-        "longBusinessSummary": "Camtek Ltd., together with its subsidiaries, develops, manufactures, and sells inspection and metrology equipment for semiconductor industry in the United States, China, Korea, Europe, and the Asia Pacific. The company offers Hawk, a platform engineered for advanced packaging; Eagle G5 for enhanced detection and metrology; Eagle-i/Plus, a system that delivers 2D inspection and metrology capabilities; Eagle-AP/Plus, which addresses the advanced packaging market using software and hardware technologies that deliver 2D and 3D inspection and metrology capabilities on the same platform; and Golden Eagle for the inspection and metrology of standard panel sizes. It also develops MicroProf AP, a wafer metrology tool for applications at 3D packaging process steps; MicroProf DI, an optical inspection tool that enables inspection of structured and unstructured wafers; MicroProf FE, a 2D/3D wafer metrology tool; MicroProf FS, a wafer metrology tool configurable; MicroProf PT for hybrid metrology applications to common panel sizes; MicroProf MHU metrology tool, a material handling unit for the semiconductor, MEMS, sapphire, and LED industries; MicroProf TL, an optical surface measurement tool for fully automatic 3D surface measurements; MicroProf 200, a measuring device for contactless and non-destructive characterization of surfaces and films; and MicroProf 300, a SurfaceSens technology for quality assurance, development, and manufacturing. The company serves semiconductor manufacturers, outsourced semiconductor assembly and test, integrated device manufacturers, and wafer level packaging subcontractors. Camtek Ltd. was incorporated in 1987 and is headquartered in Migdal HaEmek, Israel.",
-        "fullTimeEmployees": 709,
-        "industry": "Semiconductor Equipment & Materials",
-        "grossProfits": 276036000,
-        "ebitda": 144429744,
-        "freeCashflow": null,
         "shortName": "Camtek Ltd.",
-        "enterpriseValue": 3683761152,
         "symbol": "CAMT",
-        "marketCap": 3807172608,
-        "country": "Israel"
+        "totalRevenue": 544320000,
+        "ebitda": 144429744,
+        "grossProfits": 276036000,
+        "industry": "Semiconductor Equipment & Materials",
+        "country": "Israel",
+        "website": "https://www.camtek.com",
+        "freeCashflow": null,
+        "marketCap": 3838478592,
+        "enterpriseValue": 3721141504,
+        "fullTimeEmployees": 709,
+        "longBusinessSummary": "Camtek Ltd., together with its subsidiaries, develops, manufactures, and sells inspection and metrology equipment for semiconductor industry in the United States, China, Korea, Europe, and the Asia Pacific. The company offers Hawk, a platform engineered for advanced packaging; Eagle G5 for enhanced detection and metrology; Eagle-i/Plus, a system that delivers 2D inspection and metrology capabilities; Eagle-AP/Plus, which addresses the advanced packaging market using software and hardware technologies that deliver 2D and 3D inspection and metrology capabilities on the same platform; and Golden Eagle for the inspection and metrology of standard panel sizes. It also develops MicroProf AP, a wafer metrology tool for applications at 3D packaging process steps; MicroProf DI, an optical inspection tool that enables inspection of structured and unstructured wafers; MicroProf FE, a 2D/3D wafer metrology tool; MicroProf FS, a wafer metrology tool configurable; MicroProf PT for hybrid metrology applications to common panel sizes; MicroProf MHU metrology tool, a material handling unit for the semiconductor, MEMS, sapphire, and LED industries; MicroProf TL, an optical surface measurement tool for fully automatic 3D surface measurements; MicroProf 200, a measuring device for contactless and non-destructive characterization of surfaces and films; and MicroProf 300, a SurfaceSens technology for quality assurance, development, and manufacturing. The company serves semiconductor manufacturers, outsourced semiconductor assembly and test, integrated device manufacturers, and wafer level packaging subcontractors. Camtek Ltd. was incorporated in 1987 and is headquartered in Migdal HaEmek, Israel.",
+        "longName": "Camtek Ltd.",
+        "sector": "Technology"
       },
       "history": [
         {
           "date": "2000-07-01 00:00:00-04:00",
-          "close": 5.618438243865967,
+          "close": 5.618437767028809,
           "volume": 5129000.0
         },
         {
           "date": "2000-08-01 00:00:00-04:00",
-          "close": 8.804149627685547,
+          "close": 8.804150581359863,
           "volume": 5695700.0
         },
         {
@@ -26917,17 +26917,17 @@
         },
         {
           "date": "2000-12-01 00:00:00-05:00",
-          "close": 6.834800720214844,
+          "close": 6.8348002433776855,
           "volume": 1464100.0
         },
         {
           "date": "2001-01-01 00:00:00-05:00",
-          "close": 7.8773980140686035,
+          "close": 7.877398490905762,
           "volume": 1396100.0
         },
         {
           "date": "2001-02-01 00:00:00-05:00",
-          "close": 6.139736652374268,
+          "close": 6.139736175537109,
           "volume": 835700.0
         },
         {
@@ -26952,7 +26952,7 @@
         },
         {
           "date": "2001-07-01 00:00:00-04:00",
-          "close": 4.819113254547119,
+          "close": 4.819113731384277,
           "volume": 750700.0
         },
         {
@@ -26962,17 +26962,17 @@
         },
         {
           "date": "2001-09-01 00:00:00-04:00",
-          "close": 1.7979000806808472,
+          "close": 1.7979001998901367,
           "volume": 1008200.0
         },
         {
           "date": "2001-10-01 00:00:00-04:00",
-          "close": 1.6866897344589233,
+          "close": 1.686689853668213,
           "volume": 1561100.0
         },
         {
           "date": "2001-11-01 00:00:00-05:00",
-          "close": 2.7339205741882324,
+          "close": 2.7339203357696533,
           "volume": 917300.0
         },
         {
@@ -26987,12 +26987,12 @@
         },
         {
           "date": "2002-02-01 00:00:00-05:00",
-          "close": 2.7339205741882324,
+          "close": 2.7339203357696533,
           "volume": 216600.0
         },
         {
           "date": "2002-03-01 00:00:00-05:00",
-          "close": 1.834970235824585,
+          "close": 1.8349703550338745,
           "volume": 673800.0
         },
         {
@@ -27002,7 +27002,7 @@
         },
         {
           "date": "2002-05-01 00:00:00-04:00",
-          "close": 1.5106068849563599,
+          "close": 1.5106070041656494,
           "volume": 344900.0
         },
         {
@@ -27017,17 +27017,17 @@
         },
         {
           "date": "2002-08-01 00:00:00-04:00",
-          "close": 0.7784722447395325,
+          "close": 0.7784721851348877,
           "volume": 852000.0
         },
         {
           "date": "2002-09-01 00:00:00-04:00",
-          "close": 0.5838541388511658,
+          "close": 0.5838541984558105,
           "volume": 686900.0
         },
         {
           "date": "2002-10-01 00:00:00-04:00",
-          "close": 0.38923612236976624,
+          "close": 0.38923609256744385,
           "volume": 1527200.0
         },
         {
@@ -27037,22 +27037,22 @@
         },
         {
           "date": "2002-12-01 00:00:00-05:00",
-          "close": 0.28729337453842163,
+          "close": 0.28729334473609924,
           "volume": 241500.0
         },
         {
           "date": "2003-01-01 00:00:00-05:00",
-          "close": 0.3336309790611267,
+          "close": 0.3336309492588043,
           "volume": 126500.0
         },
         {
           "date": "2003-02-01 00:00:00-05:00",
-          "close": 0.34289851784706116,
+          "close": 0.34289848804473877,
           "volume": 144100.0
         },
         {
           "date": "2003-03-01 00:00:00-05:00",
-          "close": 0.34289851784706116,
+          "close": 0.34289848804473877,
           "volume": 64200.0
         },
         {
@@ -27062,7 +27062,7 @@
         },
         {
           "date": "2003-05-01 00:00:00-04:00",
-          "close": 0.7877398133277893,
+          "close": 0.7877397537231445,
           "volume": 473900.0
         },
         {
@@ -27087,7 +27087,7 @@
         },
         {
           "date": "2003-10-01 00:00:00-04:00",
-          "close": 2.2242066860198975,
+          "close": 2.2242064476013184,
           "volume": 435400.0
         },
         {
@@ -27097,22 +27097,22 @@
         },
         {
           "date": "2003-12-01 00:00:00-05:00",
-          "close": 2.6875829696655273,
+          "close": 2.6875827312469482,
           "volume": 880800.0
         },
         {
           "date": "2004-01-01 00:00:00-05:00",
-          "close": 5.106407642364502,
+          "close": 5.106407165527344,
           "volume": 4344300.0
         },
         {
           "date": "2004-02-01 00:00:00-05:00",
-          "close": 5.375165939331055,
+          "close": 5.3751654624938965,
           "volume": 2880000.0
         },
         {
           "date": "2004-03-01 00:00:00-05:00",
-          "close": 4.633763790130615,
+          "close": 4.633763313293457,
           "volume": 1309600.0
         },
         {
@@ -27122,7 +27122,7 @@
         },
         {
           "date": "2004-05-01 00:00:00-04:00",
-          "close": 4.068443775177002,
+          "close": 4.06844425201416,
           "volume": 1224000.0
         },
         {
@@ -27142,12 +27142,12 @@
         },
         {
           "date": "2004-09-01 00:00:00-04:00",
-          "close": 3.66994047164917,
+          "close": 3.669940710067749,
           "volume": 870600.0
         },
         {
           "date": "2004-10-01 00:00:00-04:00",
-          "close": 3.1509592533111572,
+          "close": 3.150959014892578,
           "volume": 1044800.0
         },
         {
@@ -27162,12 +27162,12 @@
         },
         {
           "date": "2005-01-01 00:00:00-05:00",
-          "close": 3.716278314590454,
+          "close": 3.716278553009033,
           "volume": 753400.0
         },
         {
           "date": "2005-02-01 00:00:00-05:00",
-          "close": 3.3733794689178467,
+          "close": 3.373379707336426,
           "volume": 806900.0
         },
         {
@@ -27177,12 +27177,12 @@
         },
         {
           "date": "2005-04-01 00:00:00-05:00",
-          "close": 2.6690478324890137,
+          "close": 2.6690475940704346,
           "volume": 1194800.0
         },
         {
           "date": "2005-05-01 00:00:00-04:00",
-          "close": 2.7339205741882324,
+          "close": 2.7339203357696533,
           "volume": 455400.0
         },
         {
@@ -27197,27 +27197,27 @@
         },
         {
           "date": "2005-08-01 00:00:00-04:00",
-          "close": 2.835862874984741,
+          "close": 2.8358631134033203,
           "volume": 838200.0
         },
         {
           "date": "2005-09-01 00:00:00-04:00",
-          "close": 2.7709906101226807,
+          "close": 2.7709903717041016,
           "volume": 725500.0
         },
         {
           "date": "2005-10-01 00:00:00-04:00",
-          "close": 2.6875829696655273,
+          "close": 2.6875827312469482,
           "volume": 296900.0
         },
         {
           "date": "2005-11-01 00:00:00-05:00",
-          "close": 3.466055154800415,
+          "close": 3.466054916381836,
           "volume": 1234000.0
         },
         {
           "date": "2005-12-01 00:00:00-05:00",
-          "close": 3.975768804550171,
+          "close": 3.97576904296875,
           "volume": 1084400.0
         },
         {
@@ -27232,17 +27232,17 @@
         },
         {
           "date": "2006-03-01 00:00:00-05:00",
-          "close": 4.531820774078369,
+          "close": 4.531820297241211,
           "volume": 1110400.0
         },
         {
           "date": "2006-04-01 00:00:00-05:00",
-          "close": 5.430770397186279,
+          "close": 5.4307708740234375,
           "volume": 1911600.0
         },
         {
           "date": "2006-05-01 00:00:00-04:00",
-          "close": 6.162905693054199,
+          "close": 6.162905216217041,
           "volume": 4470300.0
         },
         {
@@ -27252,12 +27252,12 @@
         },
         {
           "date": "2006-07-01 00:00:00-04:00",
-          "close": 5.7922043800354,
+          "close": 5.792203903198242,
           "volume": 1313400.0
         },
         {
           "date": "2006-08-01 00:00:00-04:00",
-          "close": 5.671725749969482,
+          "close": 5.671726226806641,
           "volume": 1391800.0
         },
         {
@@ -27277,32 +27277,32 @@
         },
         {
           "date": "2006-12-01 00:00:00-05:00",
-          "close": 3.9479665756225586,
+          "close": 3.9479663372039795,
           "volume": 2856800.0
         },
         {
           "date": "2007-01-01 00:00:00-05:00",
-          "close": 4.068443775177002,
+          "close": 4.06844425201416,
           "volume": 1247300.0
         },
         {
           "date": "2007-02-01 00:00:00-05:00",
-          "close": 4.012838840484619,
+          "close": 4.012839317321777,
           "volume": 1070200.0
         },
         {
           "date": "2007-03-01 00:00:00-05:00",
-          "close": 3.5401952266693115,
+          "close": 3.5401949882507324,
           "volume": 2056400.0
         },
         {
           "date": "2007-04-01 00:00:00-04:00",
-          "close": 3.6792080402374268,
+          "close": 3.679208278656006,
           "volume": 577300.0
         },
         {
           "date": "2007-05-01 00:00:00-04:00",
-          "close": 3.11388897895813,
+          "close": 3.113888740539551,
           "volume": 743400.0
         },
         {
@@ -27327,7 +27327,7 @@
         },
         {
           "date": "2007-10-01 00:00:00-04:00",
-          "close": 2.7246530055999756,
+          "close": 2.7246527671813965,
           "volume": 402900.0
         },
         {
@@ -27337,32 +27337,32 @@
         },
         {
           "date": "2007-12-01 00:00:00-05:00",
-          "close": 1.5940146446228027,
+          "close": 1.5940145254135132,
           "volume": 613300.0
         },
         {
           "date": "2008-01-01 00:00:00-05:00",
-          "close": 1.2974536418914795,
+          "close": 1.297453761100769,
           "volume": 623400.0
         },
         {
           "date": "2008-02-01 00:00:00-05:00",
-          "close": 1.3067212104797363,
+          "close": 1.3067213296890259,
           "volume": 706200.0
         },
         {
           "date": "2008-03-01 00:00:00-05:00",
-          "close": 1.1862432956695557,
+          "close": 1.1862434148788452,
           "volume": 643100.0
         },
         {
           "date": "2008-04-01 00:00:00-04:00",
-          "close": 1.1677082777023315,
+          "close": 1.167708396911621,
           "volume": 383400.0
         },
         {
           "date": "2008-05-01 00:00:00-04:00",
-          "close": 1.2696512937545776,
+          "close": 1.269651174545288,
           "volume": 933600.0
         },
         {
@@ -27372,7 +27372,7 @@
         },
         {
           "date": "2008-07-01 00:00:00-04:00",
-          "close": 0.7692046761512756,
+          "close": 0.7692047357559204,
           "volume": 398900.0
         },
         {
@@ -27382,12 +27382,12 @@
         },
         {
           "date": "2008-09-01 00:00:00-04:00",
-          "close": 0.7784722447395325,
+          "close": 0.7784721851348877,
           "volume": 1324400.0
         },
         {
           "date": "2008-10-01 00:00:00-04:00",
-          "close": 0.5931216478347778,
+          "close": 0.5931217074394226,
           "volume": 617100.0
         },
         {
@@ -27397,22 +27397,22 @@
         },
         {
           "date": "2008-12-01 00:00:00-05:00",
-          "close": 0.3243634104728699,
+          "close": 0.32436344027519226,
           "volume": 459800.0
         },
         {
           "date": "2009-01-01 00:00:00-05:00",
-          "close": 0.35216599702835083,
+          "close": 0.3521660268306732,
           "volume": 92400.0
         },
         {
           "date": "2009-02-01 00:00:00-05:00",
-          "close": 0.34289851784706116,
+          "close": 0.34289848804473877,
           "volume": 276000.0
         },
         {
           "date": "2009-03-01 00:00:00-05:00",
-          "close": 0.3243634104728699,
+          "close": 0.32436344027519226,
           "volume": 337700.0
         },
         {
@@ -27432,7 +27432,7 @@
         },
         {
           "date": "2009-07-01 00:00:00-04:00",
-          "close": 0.7043319940567017,
+          "close": 0.7043320536613464,
           "volume": 354100.0
         },
         {
@@ -27447,7 +27447,7 @@
         },
         {
           "date": "2009-10-01 00:00:00-04:00",
-          "close": 1.1584409475326538,
+          "close": 1.1584408283233643,
           "volume": 583300.0
         },
         {
@@ -27457,12 +27457,12 @@
         },
         {
           "date": "2009-12-01 00:00:00-05:00",
-          "close": 2.3168818950653076,
+          "close": 2.3168816566467285,
           "volume": 2050200.0
         },
         {
           "date": "2010-01-01 00:00:00-05:00",
-          "close": 2.2334742546081543,
+          "close": 2.233474016189575,
           "volume": 2019100.0
         },
         {
@@ -27472,27 +27472,27 @@
         },
         {
           "date": "2010-03-01 00:00:00-05:00",
-          "close": 2.8173279762268066,
+          "close": 2.8173282146453857,
           "volume": 2029100.0
         },
         {
           "date": "2010-04-01 00:00:00-04:00",
-          "close": 2.8173279762268066,
+          "close": 2.8173282146453857,
           "volume": 874800.0
         },
         {
           "date": "2010-05-01 00:00:00-04:00",
-          "close": 2.4188244342803955,
+          "close": 2.4188241958618164,
           "volume": 1152500.0
         },
         {
           "date": "2010-06-01 00:00:00-04:00",
-          "close": 2.2520089149475098,
+          "close": 2.252009153366089,
           "volume": 673900.0
         },
         {
           "date": "2010-07-01 00:00:00-04:00",
-          "close": 2.391021728515625,
+          "close": 2.391021966934204,
           "volume": 294800.0
         },
         {
@@ -27502,12 +27502,12 @@
         },
         {
           "date": "2010-09-01 00:00:00-04:00",
-          "close": 2.3261489868164062,
+          "close": 2.3261492252349854,
           "volume": 256000.0
         },
         {
           "date": "2010-10-01 00:00:00-04:00",
-          "close": 2.4095566272735596,
+          "close": 2.4095568656921387,
           "volume": 335200.0
         },
         {
@@ -27517,7 +27517,7 @@
         },
         {
           "date": "2010-12-01 00:00:00-05:00",
-          "close": 2.6319773197174072,
+          "close": 2.6319775581359863,
           "volume": 672400.0
         },
         {
@@ -27537,7 +27537,7 @@
         },
         {
           "date": "2011-04-01 00:00:00-04:00",
-          "close": 3.4845900535583496,
+          "close": 3.4845898151397705,
           "volume": 556800.0
         },
         {
@@ -27547,7 +27547,7 @@
         },
         {
           "date": "2011-06-01 00:00:00-04:00",
-          "close": 3.058283567428589,
+          "close": 3.058284044265747,
           "volume": 1268100.0
         },
         {
@@ -27567,22 +27567,22 @@
         },
         {
           "date": "2011-10-01 00:00:00-04:00",
-          "close": 2.0573909282684326,
+          "close": 2.0573906898498535,
           "volume": 443800.0
         },
         {
           "date": "2011-11-01 00:00:00-04:00",
-          "close": 1.7700976133346558,
+          "close": 1.7700974941253662,
           "volume": 393200.0
         },
         {
           "date": "2011-12-01 00:00:00-05:00",
-          "close": 1.6218172311782837,
+          "close": 1.6218171119689941,
           "volume": 530200.0
         },
         {
           "date": "2012-01-01 00:00:00-05:00",
-          "close": 2.0295886993408203,
+          "close": 2.029588222503662,
           "volume": 755700.0
         },
         {
@@ -27592,7 +27592,7 @@
         },
         {
           "date": "2012-03-01 00:00:00-05:00",
-          "close": 2.3168818950653076,
+          "close": 2.3168816566467285,
           "volume": 707500.0
         },
         {
@@ -27602,22 +27602,22 @@
         },
         {
           "date": "2012-05-01 00:00:00-04:00",
-          "close": 2.0203208923339844,
+          "close": 2.0203206539154053,
           "volume": 273800.0
         },
         {
           "date": "2012-06-01 00:00:00-04:00",
-          "close": 2.1037282943725586,
+          "close": 2.1037285327911377,
           "volume": 161200.0
         },
         {
           "date": "2012-07-01 00:00:00-04:00",
-          "close": 1.9461803436279297,
+          "close": 1.9461805820465088,
           "volume": 213700.0
         },
         {
           "date": "2012-08-01 00:00:00-04:00",
-          "close": 1.6866897344589233,
+          "close": 1.686689853668213,
           "volume": 184100.0
         },
         {
@@ -27627,47 +27627,47 @@
         },
         {
           "date": "2012-10-01 00:00:00-04:00",
-          "close": 1.556944489479065,
+          "close": 1.5569443702697754,
           "volume": 158400.0
         },
         {
           "date": "2012-11-01 00:00:00-04:00",
-          "close": 1.2974536418914795,
+          "close": 1.297453761100769,
           "volume": 340400.0
         },
         {
           "date": "2012-12-01 00:00:00-05:00",
-          "close": 1.2974536418914795,
+          "close": 1.297453761100769,
           "volume": 871000.0
         },
         {
           "date": "2013-01-01 00:00:00-05:00",
-          "close": 1.3067212104797363,
+          "close": 1.3067213296890259,
           "volume": 478500.0
         },
         {
           "date": "2013-02-01 00:00:00-05:00",
-          "close": 1.2974536418914795,
+          "close": 1.297453761100769,
           "volume": 731400.0
         },
         {
           "date": "2013-03-01 00:00:00-05:00",
-          "close": 1.3345239162445068,
+          "close": 1.3345237970352173,
           "volume": 461900.0
         },
         {
           "date": "2013-04-01 00:00:00-04:00",
-          "close": 1.3159886598587036,
+          "close": 1.3159887790679932,
           "volume": 281300.0
         },
         {
           "date": "2013-05-01 00:00:00-04:00",
-          "close": 1.7886325120925903,
+          "close": 1.7886326313018799,
           "volume": 2413900.0
         },
         {
           "date": "2013-06-01 00:00:00-04:00",
-          "close": 2.2242066860198975,
+          "close": 2.2242064476013184,
           "volume": 1439300.0
         },
         {
@@ -27677,22 +27677,22 @@
         },
         {
           "date": "2013-08-01 00:00:00-04:00",
-          "close": 1.5662120580673218,
+          "close": 1.5662119388580322,
           "volume": 1368700.0
         },
         {
           "date": "2013-09-01 00:00:00-04:00",
-          "close": 1.5754796266555786,
+          "close": 1.575479507446289,
           "volume": 370500.0
         },
         {
           "date": "2013-10-01 00:00:00-04:00",
-          "close": 1.6959574222564697,
+          "close": 1.6959573030471802,
           "volume": 420800.0
         },
         {
           "date": "2013-11-01 00:00:00-04:00",
-          "close": 3.808953285217285,
+          "close": 3.8089535236358643,
           "volume": 60227800.0
         },
         {
@@ -27712,7 +27712,7 @@
         },
         {
           "date": "2014-03-01 00:00:00-05:00",
-          "close": 3.41971755027771,
+          "close": 3.419717311859131,
           "volume": 10135800.0
         },
         {
@@ -27722,7 +27722,7 @@
         },
         {
           "date": "2014-05-01 00:00:00-04:00",
-          "close": 3.011946201324463,
+          "close": 3.011946439743042,
           "volume": 2431400.0
         },
         {
@@ -27732,7 +27732,7 @@
         },
         {
           "date": "2014-07-01 00:00:00-04:00",
-          "close": 3.4382524490356445,
+          "close": 3.4382522106170654,
           "volume": 45817800.0
         },
         {
@@ -27747,12 +27747,12 @@
         },
         {
           "date": "2014-10-01 00:00:00-04:00",
-          "close": 3.0675508975982666,
+          "close": 3.067551374435425,
           "volume": 4142600.0
         },
         {
           "date": "2014-11-01 00:00:00-04:00",
-          "close": 2.8636653423309326,
+          "close": 2.863665819168091,
           "volume": 4414800.0
         },
         {
@@ -27762,7 +27762,7 @@
         },
         {
           "date": "2015-01-01 00:00:00-05:00",
-          "close": 2.910003423690796,
+          "close": 2.910003662109375,
           "volume": 1757300.0
         },
         {
@@ -27777,7 +27777,7 @@
         },
         {
           "date": "2015-04-01 00:00:00-04:00",
-          "close": 3.1324241161346436,
+          "close": 3.1324238777160645,
           "volume": 1684500.0
         },
         {
@@ -27802,37 +27802,37 @@
         },
         {
           "date": "2015-09-01 00:00:00-04:00",
-          "close": 2.391021728515625,
+          "close": 2.391021966934204,
           "volume": 551100.0
         },
         {
           "date": "2015-10-01 00:00:00-04:00",
-          "close": 2.2612767219543457,
+          "close": 2.2612764835357666,
           "volume": 539500.0
         },
         {
           "date": "2015-11-01 00:00:00-04:00",
-          "close": 2.289078950881958,
+          "close": 2.289079189300537,
           "volume": 658200.0
         },
         {
           "date": "2015-12-01 00:00:00-05:00",
-          "close": 2.0110535621643066,
+          "close": 2.0110530853271484,
           "volume": 1551800.0
         },
         {
           "date": "2016-01-01 00:00:00-05:00",
-          "close": 1.7422950267791748,
+          "close": 1.7422949075698853,
           "volume": 1027400.0
         },
         {
           "date": "2016-02-01 00:00:00-05:00",
-          "close": 1.7700976133346558,
+          "close": 1.7700974941253662,
           "volume": 429800.0
         },
         {
           "date": "2016-03-01 00:00:00-05:00",
-          "close": 1.834970235824585,
+          "close": 1.8349703550338745,
           "volume": 660500.0
         },
         {
@@ -27842,12 +27842,12 @@
         },
         {
           "date": "2016-05-01 00:00:00-04:00",
-          "close": 1.7700976133346558,
+          "close": 1.7700974941253662,
           "volume": 808300.0
         },
         {
           "date": "2016-06-01 00:00:00-04:00",
-          "close": 1.9461803436279297,
+          "close": 1.9461805820465088,
           "volume": 482200.0
         },
         {
@@ -27857,7 +27857,7 @@
         },
         {
           "date": "2016-08-01 00:00:00-04:00",
-          "close": 2.289078950881958,
+          "close": 2.289079189300537,
           "volume": 810000.0
         },
         {
@@ -27867,7 +27867,7 @@
         },
         {
           "date": "2016-10-01 00:00:00-04:00",
-          "close": 2.6875829696655273,
+          "close": 2.6875827312469482,
           "volume": 1216000.0
         },
         {
@@ -27882,7 +27882,7 @@
         },
         {
           "date": "2017-01-01 00:00:00-05:00",
-          "close": 3.0768187046051025,
+          "close": 3.0768189430236816,
           "volume": 946200.0
         },
         {
@@ -27892,7 +27892,7 @@
         },
         {
           "date": "2017-03-01 00:00:00-05:00",
-          "close": 3.5309276580810547,
+          "close": 3.5309274196624756,
           "volume": 1999000.0
         },
         {
@@ -27902,27 +27902,27 @@
         },
         {
           "date": "2017-05-01 00:00:00-04:00",
-          "close": 5.866343975067139,
+          "close": 5.866344451904297,
           "volume": 13222300.0
         },
         {
           "date": "2017-06-01 00:00:00-04:00",
-          "close": 4.47621488571167,
+          "close": 4.476215362548828,
           "volume": 28162100.0
         },
         {
           "date": "2017-07-01 00:00:00-04:00",
-          "close": 4.874719619750977,
+          "close": 4.874719142913818,
           "volume": 6173200.0
         },
         {
           "date": "2017-08-01 00:00:00-04:00",
-          "close": 4.114781856536865,
+          "close": 4.114781379699707,
           "volume": 5925600.0
         },
         {
           "date": "2017-09-01 00:00:00-04:00",
-          "close": 4.744973182678223,
+          "close": 4.744973659515381,
           "volume": 3486200.0
         },
         {
@@ -27932,7 +27932,7 @@
         },
         {
           "date": "2017-11-01 00:00:00-04:00",
-          "close": 5.716785907745361,
+          "close": 5.716785430908203,
           "volume": 4493700.0
         },
         {
@@ -27942,7 +27942,7 @@
         },
         {
           "date": "2018-01-01 00:00:00-05:00",
-          "close": 6.408867835998535,
+          "close": 6.408867359161377,
           "volume": 3635900.0
         },
         {
@@ -27957,7 +27957,7 @@
         },
         {
           "date": "2018-04-01 00:00:00-04:00",
-          "close": 6.522634506225586,
+          "close": 6.522634029388428,
           "volume": 2523200.0
         },
         {
@@ -28477,8 +28477,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 81.4800033569336,
-          "volume": 12048167.0
+          "close": 82.1500015258789,
+          "volume": 12224217.0
         }
       ],
       "income_statement": [
@@ -28789,7 +28789,6 @@
           "Work In Process": null,
           "Raw Materials": null,
           "Receivables": 112234000.0,
-          "Other Receivables": null,
           "Taxes Receivable": 11677000.0,
           "Accrued Interest Receivable": 9728000.0,
           "Accounts Receivable": 90829000.0,
@@ -28875,7 +28874,6 @@
           "Work In Process": 21445000.0,
           "Raw Materials": 53966000.0,
           "Receivables": 114197000.0,
-          "Other Receivables": null,
           "Taxes Receivable": 5457000.0,
           "Accrued Interest Receivable": 9269000.0,
           "Accounts Receivable": 99471000.0,
@@ -28961,7 +28959,6 @@
           "Work In Process": 20038000.0,
           "Raw Materials": 46575000.0,
           "Receivables": 99376000.0,
-          "Other Receivables": 3690000.0,
           "Taxes Receivable": 3690000.0,
           "Accrued Interest Receivable": 8386000.0,
           "Accounts Receivable": 87300000.0,
@@ -29047,7 +29044,6 @@
           "Work In Process": 13951000.0,
           "Raw Materials": 37660000.0,
           "Receivables": 87188000.0,
-          "Other Receivables": 2598000.0,
           "Taxes Receivable": null,
           "Accrued Interest Receivable": 3979000.0,
           "Accounts Receivable": 80611000.0,
@@ -29133,7 +29129,6 @@
           "Work In Process": null,
           "Raw Materials": null,
           "Receivables": null,
-          "Other Receivables": 2623000.0,
           "Taxes Receivable": null,
           "Accrued Interest Receivable": null,
           "Accounts Receivable": null,
@@ -29458,16 +29453,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 3807172608,
-        "enterprise_value": 3683761152,
+        "market_cap": 3838478592,
+        "enterprise_value": 3721141504,
         "short_ratio": 6.0,
         "short_percent_of_float": 0.119899996,
-        "held_percent_institutions": 0.5505,
+        "held_percent_institutions": 0.55084,
         "held_percent_insiders": 0.37839,
         "sector": "Technology",
         "industry": "Semiconductor Equipment & Materials",
-        "trailing_pe": 30.631578,
-        "price_to_book": 5.0461392,
+        "trailing_pe": 31.475098,
+        "price_to_book": 5.0876327,
         "gross_margins": 0.50712,
         "profit_margins": 0.24559,
         "revenue_growth": 0.28
@@ -30070,31 +30065,31 @@
     "yfinance": {
       "ticker": "TUYA",
       "info": {
-        "website": "https://www.tuya.com",
-        "longName": "Tuya Inc.",
-        "totalRevenue": 356916992,
-        "sector": "Technology",
-        "longBusinessSummary": "Tuya Inc. provides artificial intelligence (AI) cloud platform services in the People's Republic of China. Its AI cloud developer platform delivers a suite of offerings, including platform-as-a-service (PaaS), software-as-a-service (SaaS), and smart solutions to developers of smart device, commercial applications, and industries. The company's PaaS offering enables original equipment manufacturers and brands, and developers to develop, launch, manage, and monetize software-enabled smart devices and services. Its SaaS offering enables businesses to deploy, connect, and manage smart devices in various vertical scenarios for spatial intelligence and cloud-based software value-added services to build their own autonomous and controllable smart business platforms. Its solutions include cube private cloud, smart hospitality, smart residential, commercial lighting, and smart house and real estate. The company also offers a range of other cloud-based value-added services to enhance their ability to develop and manage IoT experiences for businesses, developers, and end users. In addition, it provides smart solutions for smart devices integrated with AI and intelligent software capabilities. The company serves brands, original equipment manufacturers, industry operators, and system integrators across a range of industry verticals, such as smart home and business, renewable energy, education, agriculture, outdoors and sport, and entertainment. Tuya Inc. was founded in 2014 and is based in Hangzhou, the People's Republic of China.",
-        "fullTimeEmployees": 1441,
-        "industry": "Software - Infrastructure",
-        "grossProfits": 166386000,
-        "ebitda": 34646752,
-        "freeCashflow": -51005752,
         "shortName": "Tuya Inc.",
-        "enterpriseValue": -51097964,
         "symbol": "TUYA",
+        "totalRevenue": 356916992,
+        "ebitda": 34646752,
+        "grossProfits": 166386000,
+        "industry": "Software - Infrastructure",
+        "country": "China",
+        "website": "https://www.tuya.com",
+        "freeCashflow": -51005752,
         "marketCap": 901482944,
-        "country": "China"
+        "enterpriseValue": -63400408,
+        "fullTimeEmployees": 1441,
+        "longBusinessSummary": "Tuya Inc. provides artificial intelligence (AI) cloud platform services in the People's Republic of China. Its AI cloud developer platform delivers a suite of offerings, including platform-as-a-service (PaaS), software-as-a-service (SaaS), and smart solutions to developers of smart device, commercial applications, and industries. The company's PaaS offering enables original equipment manufacturers and brands, and developers to develop, launch, manage, and monetize software-enabled smart devices and services. Its SaaS offering enables businesses to deploy, connect, and manage smart devices in various vertical scenarios for spatial intelligence and cloud-based software value-added services to build their own autonomous and controllable smart business platforms. Its solutions include cube private cloud, smart hospitality, smart residential, commercial lighting, and smart house and real estate. The company also offers a range of other cloud-based value-added services to enhance their ability to develop and manage IoT experiences for businesses, developers, and end users. In addition, it provides smart solutions for smart devices integrated with AI and intelligent software capabilities. The company serves brands, original equipment manufacturers, industry operators, and system integrators across a range of industry verticals, such as smart home and business, renewable energy, education, agriculture, outdoors and sport, and entertainment. Tuya Inc. was founded in 2014 and is based in Hangzhou, the People's Republic of China.",
+        "longName": "Tuya Inc.",
+        "sector": "Technology"
       },
       "history": [
         {
           "date": "2021-03-01 00:00:00-05:00",
-          "close": 19.423192977905273,
+          "close": 19.42319107055664,
           "volume": 35519500.0
         },
         {
           "date": "2021-04-01 00:00:00-04:00",
-          "close": 17.815311431884766,
+          "close": 17.8153133392334,
           "volume": 20720800.0
         },
         {
@@ -30104,12 +30099,12 @@
         },
         {
           "date": "2021-06-01 00:00:00-04:00",
-          "close": 22.510324478149414,
+          "close": 22.51032257080078,
           "volume": 18748900.0
         },
         {
           "date": "2021-07-01 00:00:00-04:00",
-          "close": 18.265520095825195,
+          "close": 18.265518188476562,
           "volume": 25994600.0
         },
         {
@@ -30134,12 +30129,12 @@
         },
         {
           "date": "2021-12-01 00:00:00-05:00",
-          "close": 5.742429733276367,
+          "close": 5.742430210113525,
           "volume": 64564900.0
         },
         {
           "date": "2022-01-01 00:00:00-05:00",
-          "close": 5.099277496337891,
+          "close": 5.099277973175049,
           "volume": 39219800.0
         },
         {
@@ -30149,7 +30144,7 @@
         },
         {
           "date": "2022-03-01 00:00:00-05:00",
-          "close": 2.7196149826049805,
+          "close": 2.7196147441864014,
           "volume": 71354900.0
         },
         {
@@ -30164,7 +30159,7 @@
         },
         {
           "date": "2022-06-01 00:00:00-04:00",
-          "close": 2.4072265625,
+          "close": 2.407226324081421,
           "volume": 42444800.0
         },
         {
@@ -30174,12 +30169,12 @@
         },
         {
           "date": "2022-08-01 00:00:00-04:00",
-          "close": 1.212801218032837,
+          "close": 1.2128013372421265,
           "volume": 21699100.0
         },
         {
           "date": "2022-09-01 00:00:00-04:00",
-          "close": 0.8544735908508301,
+          "close": 0.8544735312461853,
           "volume": 13956300.0
         },
         {
@@ -30194,7 +30189,7 @@
         },
         {
           "date": "2022-12-01 00:00:00-05:00",
-          "close": 1.7548863887786865,
+          "close": 1.754886507987976,
           "volume": 26255000.0
         },
         {
@@ -30204,7 +30199,7 @@
         },
         {
           "date": "2023-02-01 00:00:00-05:00",
-          "close": 1.9018927812576294,
+          "close": 1.9018926620483398,
           "volume": 11154200.0
         },
         {
@@ -30219,7 +30214,7 @@
         },
         {
           "date": "2023-05-01 00:00:00-04:00",
-          "close": 1.8192018270492554,
+          "close": 1.8192017078399658,
           "volume": 8346000.0
         },
         {
@@ -30239,17 +30234,17 @@
         },
         {
           "date": "2023-09-01 00:00:00-04:00",
-          "close": 1.4241225719451904,
+          "close": 1.4241224527359009,
           "volume": 5365100.0
         },
         {
           "date": "2023-10-01 00:00:00-04:00",
-          "close": 1.5711287260055542,
+          "close": 1.5711288452148438,
           "volume": 2877100.0
         },
         {
           "date": "2023-11-01 00:00:00-04:00",
-          "close": 2.0397109985351562,
+          "close": 2.0397112369537354,
           "volume": 6188800.0
         },
         {
@@ -30259,7 +30254,7 @@
         },
         {
           "date": "2024-01-01 00:00:00-05:00",
-          "close": 1.681383490562439,
+          "close": 1.6813833713531494,
           "volume": 6732400.0
         },
         {
@@ -30279,12 +30274,12 @@
         },
         {
           "date": "2024-05-01 00:00:00-04:00",
-          "close": 1.8559532165527344,
+          "close": 1.855953335762024,
           "volume": 7594800.0
         },
         {
           "date": "2024-06-01 00:00:00-04:00",
-          "close": 1.5711287260055542,
+          "close": 1.5711288452148438,
           "volume": 4834800.0
         },
         {
@@ -30294,7 +30289,7 @@
         },
         {
           "date": "2024-08-01 00:00:00-04:00",
-          "close": 1.4241225719451904,
+          "close": 1.4241224527359009,
           "volume": 14765400.0
         },
         {
@@ -30304,7 +30299,7 @@
         },
         {
           "date": "2024-10-01 00:00:00-04:00",
-          "close": 1.4589334726333618,
+          "close": 1.4589335918426514,
           "volume": 19909000.0
         },
         {
@@ -30324,7 +30319,7 @@
         },
         {
           "date": "2025-02-01 00:00:00-05:00",
-          "close": 3.263404369354248,
+          "close": 3.263404130935669,
           "volume": 145496700.0
         },
         {
@@ -30435,7 +30430,7 @@
         {
           "date": "2026-12-01 00:00:00-05:00",
           "close": 1.4700000286102295,
-          "volume": 10525237.0
+          "volume": 10631541.0
         }
       ],
       "income_statement": [
@@ -31391,7 +31386,7 @@
       ],
       "key_metrics": {
         "market_cap": 901482944,
-        "enterprise_value": -51097964,
+        "enterprise_value": -63400408,
         "short_ratio": 1.94,
         "short_percent_of_float": 0.0047,
         "held_percent_institutions": 0.26676,
@@ -31611,21 +31606,21 @@
     "yfinance": {
       "ticker": "AMRX",
       "info": {
-        "website": "https://www.amneal.com",
-        "longName": "Amneal Pharmaceuticals, Inc.",
-        "totalRevenue": 3195718912,
-        "sector": "Healthcare",
-        "longBusinessSummary": "Amneal Pharmaceuticals, Inc., a global biopharmaceutical company, develops, manufactures, markets, and distributes generics, injectables, biosimilars, and specialty branded pharmaceutical products in the United States, India, Ireland, and internationally. The company operates through three segments: Affordable Medicines, Specialty, and AvKARE. The Affordable Medicines segment offers dosage forms and delivery systems, which include immediate and extended-release oral solids, powders, liquids, sterile injectables, nasal sprays, inhalation and respiratory products, biosimilar products, ophthalmics, films, transdermal patches, and topicals. The Specialty segment develops, promotes, sells, and distributes pharmaceutical products with a focus on central nervous system and endocrine disorders, including Parkinson's disease. This segment provides Rytary, an oral capsule formulation of carbidopa-levodopa to treat Parkinson's disease, post-encephalitic parkinsonism, and parkinsonism; Unithroid and ONGENTYS for the treatment of hypothyroidism; and CREXONT, which is use for the treatment of Parkinson's disease. The AvKARE segment offers pharmaceuticals, medical and surgical products, and services primarily to governmental agencies, the Department of Defense, and the Department of Veterans Affairs. This segment also distributes bottle and unit dose pharmaceuticals under the AvKARE and AvPAK names; and packages and distributes pharmaceuticals and vitamins to its retail and institutional customers. It sells its products through wholesalers, distributors, retail pharmacies, managed care organizations, purchasing co-ops, hospitals, government agencies, institutions, and pharmaceutical companies. The company was formerly known as Atlas Holdings, Inc. and changed its name to Amneal Pharmaceuticals, Inc. in 2018. Amneal Pharmaceuticals, Inc. was founded in 2002 and is headquartered in Bridgewater, New Jersey.",
-        "fullTimeEmployees": 8700,
-        "industry": "Drug Manufacturers - Specialty & Generic",
-        "grossProfits": 1278695936,
-        "ebitda": 726766016,
-        "freeCashflow": -45125624,
         "shortName": "Amneal Pharmaceuticals, Inc.",
-        "enterpriseValue": 11069423616,
         "symbol": "AMRX",
-        "marketCap": 7795735040,
-        "country": "United States"
+        "totalRevenue": 3195718912,
+        "ebitda": 726766016,
+        "grossProfits": 1278695936,
+        "industry": "Drug Manufacturers - Specialty & Generic",
+        "country": "United States",
+        "website": "https://www.amneal.com",
+        "freeCashflow": -45125624,
+        "marketCap": 7727794688,
+        "enterpriseValue": 10957931520,
+        "fullTimeEmployees": 8700,
+        "longBusinessSummary": "Amneal Pharmaceuticals, Inc., a global biopharmaceutical company, develops, manufactures, markets, and distributes generics, injectables, biosimilars, and specialty branded pharmaceutical products in the United States, India, Ireland, and internationally. The company operates through three segments: Affordable Medicines, Specialty, and AvKARE. The Affordable Medicines segment offers dosage forms and delivery systems, which include immediate and extended-release oral solids, powders, liquids, sterile injectables, nasal sprays, inhalation and respiratory products, biosimilar products, ophthalmics, films, transdermal patches, and topicals. The Specialty segment develops, promotes, sells, and distributes pharmaceutical products with a focus on central nervous system and endocrine disorders, including Parkinson's disease. This segment provides Rytary, an oral capsule formulation of carbidopa-levodopa to treat Parkinson's disease, post-encephalitic parkinsonism, and parkinsonism; Unithroid and ONGENTYS for the treatment of hypothyroidism; and CREXONT, which is use for the treatment of Parkinson's disease. The AvKARE segment offers pharmaceuticals, medical and surgical products, and services primarily to governmental agencies, the Department of Defense, and the Department of Veterans Affairs. This segment also distributes bottle and unit dose pharmaceuticals under the AvKARE and AvPAK names; and packages and distributes pharmaceuticals and vitamins to its retail and institutional customers. It sells its products through wholesalers, distributors, retail pharmacies, managed care organizations, purchasing co-ops, hospitals, government agencies, institutions, and pharmaceutical companies. The company was formerly known as Atlas Holdings, Inc. and changed its name to Amneal Pharmaceuticals, Inc. in 2018. Amneal Pharmaceuticals, Inc. was founded in 2002 and is headquartered in Bridgewater, New Jersey.",
+        "longName": "Amneal Pharmaceuticals, Inc.",
+        "sector": "Healthcare"
       },
       "history": [
         {
@@ -32145,8 +32140,8 @@
         },
         {
           "date": "2026-12-01 00:00:00-05:00",
-          "close": 22.375,
-          "volume": 44467616.0
+          "close": 22.18000030517578,
+          "volume": 45376461.0
         }
       ],
       "income_statement": [
@@ -33116,16 +33111,16 @@
         }
       ],
       "key_metrics": {
-        "market_cap": 7795735040,
-        "enterprise_value": 11069423616,
+        "market_cap": 7727794688,
+        "enterprise_value": 10957931520,
         "short_ratio": 4.66,
         "short_percent_of_float": 0.040900003,
-        "held_percent_institutions": 0.50689,
+        "held_percent_institutions": 0.50723,
         "held_percent_insiders": 0.52055,
         "sector": "Healthcare",
         "industry": "Drug Manufacturers - Specialty & Generic",
-        "trailing_pe": 55.9375,
-        "price_to_book": 14.672132,
+        "trailing_pe": 55.45,
+        "price_to_book": 14.544263,
         "gross_margins": 0.40013,
         "profit_margins": 0.04171,
         "revenue_growth": 0.1
